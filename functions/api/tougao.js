@@ -4,7 +4,7 @@
 //
 // 环境变量（Cloudflare Pages > 设置 > 变量和密钥；亦可由 Cloudflare API 写入）：
 //   SERVERCHAN_SENDKEY  推荐。在 https://sct.ftqq.com 微信扫码获取，免费每天 5 条。
-//                       2026-12-14 已由站主提供并在生产/预览环境配置为 secret_text。
+//                       2026-12-16 由站主提供并在生产/预览环境配置为 secret_text（写入时经 CF API 回读确认）。
 //                       SCT 开头（Turbo）与 sctp 开头（Server酱³）都支持。
 //   ZOHO_API_KEY        备选。ZeptoMail API Key。
 //   FROM_EMAIL / TO_EMAIL  备选。ZeptoMail 发件/收件地址。
