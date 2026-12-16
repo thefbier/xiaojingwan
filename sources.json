@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "name": "小径湾生活站 · 信源清单",
+    "verified_on": "2026-12-16",
+    "note": "A=官方原文；B=权威媒体；C=平台报价，须标口径；L=在场经验。平台类只登记到平台首页或栏目页：具体挂牌与报价页面会下架，引用时以平台当日页面为准"
+  },
+  "credibility": {
+    "A": "官方原文",
+    "B": "权威媒体",
+    "C": "商业平台",
+    "L": "本地经验"
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "name": "广东省文化和旅游厅：霞涌滨海旅游度假区获评省级旅游度假区公告（2026-11-16）",
+      "channel": "政府",
+      "url": "https://whly.gd.gov.cn/open_newggl/content/post_4981004.html",
+      "category": "定位",
+      "credibility": "A"
+    },
+    {
+      "id": "S02",
+      "name": "广东省文化和旅游厅：省级旅游度假区评定公示（2026-10-29 至 11-04）",
+      "channel": "政府",
+      "url": "https://whly.gd.gov.cn/open_newggl/content/post_4972504.html",
+      "category": "定位",
+      "credibility": "A"
+    },
+    {
+      "id": "S03",
+      "name": "惠州市政府：霞涌滨海旅游度假区获评省级旅游度假区（范围、面积、一带两心十组团）",
+      "channel": "政府",
+      "url": "https://www.huizhou.gov.cn/zjhz/yjcs/lysd/content/post_5899333.html",
+      "category": "定位",
+      "credibility": "A"
+    },
+    {
+      "id": "S04",
+      "name": "大亚湾霞涌滨海旅游度假区官网：交通攻略（小径湾出口、189 路、停车场收费）",
+      "channel": "景区官网",
+      "url": "http://xcbhlydjq.cn/NewsDetail.aspx?ID=333",
+      "category": "交通",
+      "credibility": "A"
+    },
+    {
+      "id": "S05",
+      "name": "大亚湾霞涌滨海旅游度假区官网：游园须知（沙滩园区 8:00–23:00、一期泳场 8:00–19:30、禁带物品）",
+      "channel": "景区官网",
+      "url": "http://xcbhlydjq.cn/NewsDetail.aspx?ID=299",
+      "category": "沙滩",
+      "credibility": "A"
+    },
+    {
+      "id": "S06",
+      "name": "大亚湾霞涌滨海旅游度假区官网：霞涌—巽寮湾海上观光航线（11.3 海里、128/88 元）",
+      "channel": "景区官网",
+      "url": "http://www.xcbhlydjq.cn/NewsDetail.aspx?ID=356",
+      "category": "游玩",
+      "credibility": "A"
+    },
+    {
+      "id": "S07",
+      "name": "大亚湾霞涌滨海旅游度假区官网：大亚湾（霞涌）文化艺术中心开放时间与免费展览",
+      "channel": "景区官网",
+      "url": "http://xcbhlydjq.cn/NewsDetail.aspx?ID=346",
+      "category": "配套",
+      "credibility": "A"
+    },
+    {
+      "id": "S08",
+      "name": "大亚湾霞涌滨海旅游度假区官网：外籍人口约 450 人，主要居住在小径湾区域",
+      "channel": "景区官网",
+      "url": "http://xcbhlydjq.cn/NewsDetail.aspx?ID=319",
+      "category": "人口",
+      "credibility": "A"
+    },
+    {
+      "id": "S09",
+      "name": "大亚湾开发区简介（森林覆盖率 44.38%；2025 年空气质量综合指数 2.41、优良率 97.0%）",
+      "channel": "政府",
+      "url": "https://www.dayawan.gov.cn/bdgk/kfqjj/",
+      "category": "环境",
+      "credibility": "A"
+    },
+    {
+      "id": "S10",
+      "name": "惠州市政府：大亚湾滨海绿网建设进展（主线 20 宗项目已开工 15 宗，预计 2026 年 12 月底基本建成，2026-11-27）",
+      "channel": "政府",
+      "url": "https://www.huizhou.gov.cn/zwgk/hzsz/xqyw/content/post_5902975.html",
+      "category": "绿道",
+      "credibility": "A"
+    },
+    {
+      "id": "S11",
+      "name": "大亚湾开发区：滨海绿网重点线路约 70 公里（主线约 36 + 副线约 34），沿线 10 座驿站",
+      "channel": "政府",
+      "url": "https://www.dayawan.gov.cn/gkmlpt/content/5/5904/post_5904642.html",
+      "category": "绿道",
+      "credibility": "A"
+    },
+    {
+      "id": "S12",
+      "name": "南方+：大亚湾滨海绿网与乌山头绿道相关报道（2026）",
+      "channel": "媒体",
+      "url": "https://www.nfnews.com/content/ky9vjGzA3G.html",
+      "category": "绿道",
+      "credibility": "B"
+    },
+    {
+      "id": "S13",
+      "name": "大亚湾开发区：医疗机构信息公示（惠亚医院、霞涌社区卫生服务中心，2026 更新）",
+      "channel": "政府",
+      "url": "https://www.dayawan.gov.cn/dywqzdlyxxgk/ylwsjgxxgk/ywgk/content/post_5697981.html",
+      "category": "医疗",
+      "credibility": "A"
+    },
+    {
+      "id": "S14",
+      "name": "大亚湾开发区：医疗机构信息公示（第二批次，含机构级别与电话）",
+      "channel": "政府",
+      "url": "https://www.dayawan.gov.cn/dywqzdlyxxgk/ylwsjgxxgk/ywgk/content/post_5816822.html",
+      "category": "医疗",
+      "credibility": "A"
+    },
+    {
+      "id": "S15",
+      "name": "大亚湾开发区：惠州市中大惠亚医院急诊科介绍（24 小时、急诊专线 0752-6516120）",
+      "channel": "政府",
+      "url": "https://www.dayawan.gov.cn/dywqzdlyxxgk/ylwsjgxxgk/ywgk/content/post_4905225.html",
+      "category": "医疗",
+      "credibility": "A"
+    },
+    {
+      "id": "S16",
+      "name": "大亚湾开发区：旅游企业名单（旅行社与旅游服务企业）",
+      "channel": "政府",
+      "url": "https://www.dayawan.gov.cn/dywqzdlyxxgk/lyscjgzfxxgk/cyzl/content/post_5303923.html",
+      "category": "地点",
+      "credibility": "A"
+    },
+    {
+      "id": "S17",
+      "name": "大亚湾生态环境分局：2026 年法治政府建设报告（2026 年调处环境信访 377 宗；“楼企相邻”异味噪声投诉上升）",
+      "channel": "政府",
+      "url": "https://www.dayawan.gov.cn/hzdywbhj/gkmlpt/content/5/5903/post_5903940.html",
+      "category": "环境",
+      "credibility": "A"
+    },
+    {
+      "id": "S18",
+      "name": "大亚湾生态环境分局：2025 年法治政府建设报告（2025 年调处环境信访 361 宗）",
+      "channel": "政府",
+      "url": "https://www.dayawan.gov.cn/hzdywbhj/gkmlpt/content/5/5661/post_5661666.html",
+      "category": "环境",
+      "credibility": "A"
+    },
+    {
+      "id": "S19",
+      "name": "惠州市政府：防台风《告全体市民书》（2026-07-25 15 时起全市“五停”）",
+      "channel": "政府",
+      "url": "https://www.huizhou.gov.cn/zwgk/tzgggs/hdtz/content/post_5818792.html",
+      "category": "台风",
+      "credibility": "A"
+    },
+    {
+      "id": "S20",
+      "name": "惠州市应急管理局：台风“红霞”防御与登陆情况通报（2026-07-26 03:50 惠东平海镇登陆）",
+      "channel": "政府",
+      "url": "https://yingji.huizhou.gov.cn/gzdt/content/post_5818865.html",
+      "category": "台风",
+      "credibility": "A"
+    },
+    {
+      "id": "S21",
+      "name": "惠州市政府：关于分批解除“五停”的通告（2026-07-26 16 时起）",
+      "channel": "政府",
+      "url": "https://www.huizhou.gov.cn/zdlyxxgk/shgysyjs/zhsgjyly/content/post_5819038.html",
+      "category": "台风",
+      "credibility": "A"
+    },
+    {
+      "id": "S22",
+      "name": "安居客：霞涌租金榜与华润小径湾小区页（2026-12 检索；一室 1,500、两室 2,600、三室 6,000 元/月，物业费 3.3 元/㎡·月，车位 180 元/月）",
+      "channel": "商业平台",
+      "url": "https://huizhou.anjuke.com/",
+      "category": "月租",
+      "credibility": "C"
+    },
+    {
+      "id": "S23",
+      "name": "58 同城：华润小径湾租房与二手房频道（2026-11/12 检索；二手挂牌 8,800 元/㎡ 同比 -12%，短租一居 4,300–4,600 元/月）",
+      "channel": "商业平台",
+      "url": "https://huizhou.58.com/",
+      "category": "房价",
+      "credibility": "C"
+    },
+    {
+      "id": "S24",
+      "name": "房天下：华润小径湾挂牌与签约记录（2026-10 至 12；周挂牌 8,601 元/㎡，签约个案 4,887 与 15,592 元/㎡）",
+      "channel": "商业平台",
+      "url": "https://huizhou.fang.com/",
+      "category": "房价",
+      "credibility": "C"
+    },
+    {
+      "id": "S25",
+      "name": "中国房价行情：华润小径湾平均房租 26.09 元/月/㎡（2026 年二季度）",
+      "channel": "商业平台",
+      "url": "https://www.creprice.cn/",
+      "category": "月租",
+      "credibility": "C"
+    },
+    {
+      "id": "S26",
+      "name": "携程、猫眼、腾讯地图：商户营业时间、水上项目与停车报价（2026-12 检索，属商业报价口径）",
+      "channel": "商业平台",
+      "url": "https://www.ctrip.com/",
+      "category": "配套",
+      "credibility": "C"
+    },
+    {
+      "id": "S27",
+      "name": "惠州本地宝：小径湾沙滩与霞涌景区开放信息（2026）",
+      "channel": "本地媒体",
+      "url": "http://huizhou.bendibao.com/",
+      "category": "沙滩",
+      "credibility": "C"
+    },
+    {
+      "id": "S28",
+      "name": "南方+：绿色石化区的“蓝天答卷”（6 座大气自动监测站、10 套预警装置、63 种特征因子）",
+      "channel": "媒体",
+      "url": "https://www.nfnews.com/",
+      "category": "环境",
+      "credibility": "B"
+    },
+    {
+      "id": "S29",
+      "name": "中国气象局：2026 年台风“红霞”预警发布记录（惠东、大亚湾台风红色预警）",
+      "channel": "政府",
+      "url": "https://www.cma.gov.cn/",
+      "category": "台风",
+      "credibility": "A"
+    },
+    {
+      "id": "S30",
+      "name": "住户在场经验：防潮做法、短租带看、台风前后小区实况（L 级，非官方）",
+      "channel": "住户",
+      "url": "mailto:hello@xiaojingwan.cn",
+      "category": "经验",
+      "credibility": "L"
+    }
+  ],
+  "audiences": [
+    {
+      "id": "A1",
+      "name": "深圳/东莞周末家庭",
+      "size": "公开统计未取得",
+      "wants": [
+        "自驾路线",
+        "停车",
+        "亲子与沙滩"
+      ],
+      "where": [
+        "小红书",
+        "本地群"
+      ],
+      "value": "即到即走的一日/两日安排"
+    },
+    {
+      "id": "A2",
+      "name": "淡季月租旅居客",
+      "size": "公开统计未取得",
+      "wants": [
+        "月租口径",
+        "水电物业",
+        "超市与就医"
+      ],
+      "where": [
+        "租房平台",
+        "中介"
+      ],
+      "value": "把长期住的成本讲清楚"
+    },
+    {
+      "id": "A3",
+      "name": "已购/已租住户",
+      "size": "公开统计未取得",
+      "wants": [
+        "生活成本",
+        "台风与防潮",
+        "周边变化"
+      ],
+      "where": [
+        "业主群",
+        "现场"
+      ],
+      "value": "可核查的在地事实"
+    }
+  ],
+  "gaps": [
+    "小径湾专项控规未检索到（目前只有霞涌滨海旅游度假区等上位文件）",
+    "石化区安全防护距离的具体数值未检索到公开文件；377 宗为全部环境信访总量，非单列异味投诉",
+    "小径湾沙滩是否设官方管理泳场与救生员，未取得公开文件（黄金海岸一期公共泳场有官方开放时间）",
+    "大亚湾滨海绿网主线是否已全线贯通：截至 2026-12-16 未见贯通公告，仅有 2026-11-27 的施工进度表述；乌山头绿道长度有约 3、3.3、3.8 公里三种公开口径",
+    "华润小径湾小区内停车场官方收费标准未取得，现仅有平台用户反馈 60 元/天、路边约 35 元/天（C 级）",
+    "深圳沙田地铁站 268 路、罗湖与南山往返小径湾的社区班车，未取得运营方官方时刻与票价",
+    "大亚湾开发区 2026 年全年空气质量数据未发布（年度公报按惯例约在次年 4 月）",
+    "小径湾月租与二手房成交的官方统计未取得；同一小区各平台挂牌均价相差约 17–30%，必须标平台与日期，挂牌不等于成交",
+    "惠亚医院官方机构级别为“三级”综合医院，未列为三甲（医院官网表述为按三级甲等标准建设）",
+    "外籍人口约 450 人为度假区官网口径，非社区常住人口普查数据"
+  ]
+}
