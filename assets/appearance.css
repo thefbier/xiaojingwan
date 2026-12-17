@@ -109,3 +109,23 @@ html[data-theme="dark"] .claim-btn{border-color:var(--sea-700);color:var(--sea-7
   #sac-top{right:10px;bottom:10px;padding:10px 12px;font-size:12.5px;opacity:.62}
 }
 @media print{#sac,#sac-top{display:none!important}}
+
+/* BOOTSTRAP:THEME:START */
+/* 品牌皮肤：青绿·第二居所 —— 由 site.json.theme 生成，重跑 bootstrap 会覆盖此块。 */
+html:not([data-theme="dark"]){
+  --sea-900:#123B36;--sea-800:#17534A;--sea-700:#1E7063;--sea-600:#2A8C79;
+  --sand:#E9E8DA;--sand-deep:#DCE0CD;--ink:#16302B;--muted:#567268;--paper:#FAFBF5;
+  --line:rgba(18,59,54,.13);--accent:#B8642E;
+  --hero-bg:linear-gradient(160deg,#10372F 0%,#1A6152 62%,#2A806C 100%);
+  --shadow:0 6px 24px rgba(18,59,54,.07);
+}
+html[data-theme="dark"]{
+  --sea-900:#D8EDE3;--sea-800:#B3D6C6;--sea-700:#8AC4AE;--sea-600:#5FA98E;
+  --sand:#0E1513;--sand-deep:#15201D;--ink:#E4EFEA;--muted:#9DB8AE;--paper:#17211F;
+  --line:rgba(200,232,222,.14);--accent:#B8642E;
+  --hero-bg:linear-gradient(160deg,#10372F 0%,#1A6152 62%,#2A806C 100%);
+  --shadow:0 6px 24px rgba(0,0,0,.30);
+}
+.brand-mark{border-radius:28% 72% 64% 12%;transform:rotate(-32deg)}
+/* BOOTSTRAP:THEME:END */
+

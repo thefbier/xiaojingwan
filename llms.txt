@@ -23,6 +23,7 @@
 - https://xiaojingwan.cn/guanyu ：关于本站与编辑纪律
 - https://xiaojingwan.cn/gengxin ：更新日志与下次复核日期
 - https://xiaojingwan.cn/tougao ：投稿与纠错
+- https://xiaojingwan.cn/geo ：AI 可读性七维自检与证据（七项自检、geo-status.json，本地可复跑）
 - https://xiaojingwan.cn/en/ ：英文摘要（6 页）
 
 落地指南（3 篇）

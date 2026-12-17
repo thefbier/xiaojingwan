@@ -8,6 +8,14 @@
   },
   "entries": [
     {
+      "date": "2026-12-18",
+      "status": "已核查",
+      "label": "GEO",
+      "title": "补齐七维 GEO 资产：robots 显式放行 AI 爬虫、/geo 七项自检页上线、sitemap/页脚/部署清单含入口",
+      "note": "按能力包 upgrade.py 重建能力资产，事实真源（content.json、faq.json、sources.json、en.json）未改动；本轮复核 faq.json 8 条与 content.json 9 篇长文，均无「待补」占位，事实结论与 checkedOn 保持 2026-12-16。新增：robots.txt 分类声明搜索索引/用户触发/训练三类 AI 爬虫；Organization @id 与 sameAs 指向本站仓库 thefbier/xiaojingwan；/geo 自检页与 geo-status.json（7 项中 6 项达标、1 项部分达标：引用监测属站外抽测）；sitemap 32 条含 /geo；中文页脚与英文页脚均加 /geo 入口，llms.txt 登记 /geo。下次复核 2026-12-21（周一）。",
+      "url": "/geo"
+    },
+    {
       "date": "2026-12-16",
       "status": "已核查",
       "label": "建站",
