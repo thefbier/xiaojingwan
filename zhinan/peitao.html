@@ -15,27 +15,51 @@
 <link rel="stylesheet" href="../assets/appearance.css?v=8d79c399">
 <script src="../assets/appearance.js?v=8d79c399"></script>
 <style>
-.g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:52px 0 96px}
-.g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin-bottom:12px}
-.g-hero h1{font-size:30px;line-height:1.36;font-weight:600;margin:0 0 12px;max-width:26em}
-.g-hero .meta{font-size:13px;color:#cfe6ee}
-.g-main{background:var(--sand);padding:0 0 64px}
-.g-body{max-width:760px;margin:0 auto;padding:0 24px}
-.g-crumb{font-size:13px;color:var(--muted);padding:16px 0 0}
+.g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:44px 0 94px;position:relative;overflow:hidden}
+.g-hero .wrap{position:relative;z-index:2}
+.g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin:0 0 12px}
+.g-hero h1{font-size:29px;line-height:1.42;font-weight:600;margin:0 0 10px;max-width:26em}
+.g-hero .meta{font-size:13px;color:#cfe6ee;margin:0}
+.g-main{background:var(--sand);padding:0 0 72px}
+.g-body{max-width:720px;margin:0 auto;padding:0 24px}
+.g-crumb{font-size:13px;color:var(--muted);padding:18px 0 0;line-height:1.7}
 .g-crumb a{color:var(--sea-700);border-bottom:1px solid var(--line)}
-.g-context{font-size:13px;color:var(--muted);line-height:1.8;margin:10px 0 0}
+.g-context{font-size:13px;color:var(--muted);line-height:1.8;margin:12px 0 0}
 .g-context a{color:var(--sea-700);border-bottom:1px solid var(--line)}
-.lead{background:var(--paper);border-left:4px solid var(--accent);border-radius:12px;padding:20px 24px;margin:26px 0;box-shadow:var(--shadow);font-size:16px;line-height:1.85}
-.g-body h2{font-size:20px;color:var(--sea-900);margin:30px 0 12px}
-.g-body p{color:var(--ink);font-size:15.5px;line-height:1.9}
-.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:14px 0}
-.qa h3{font-size:16.5px;color:var(--sea-900);margin:0 0 8px;line-height:1.5}
-.qa p{margin:0;font-size:15px}
-.tags{margin:18px 0}
-.disclaimer{font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:14px;margin-top:26px}
-.related{background:var(--sand-deep);border-radius:14px;padding:20px 24px;margin:30px 0 0}
-.related b{color:var(--sea-900);display:block;margin-bottom:8px}
-.related a{display:block;color:var(--sea-700);padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.lead{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:18px 22px;margin:20px 0 6px;box-shadow:var(--shadow);font-size:15.5px;line-height:1.9;color:var(--sea-900)}
+.lead-k{display:block;font-size:11px;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:5px}
+.sec{margin:36px 0 0}
+.sec h2{display:flex;align-items:baseline;gap:10px;font-size:19px;line-height:1.55;font-weight:600;color:var(--sea-900);margin:0 0 12px}
+.sec-n{flex:none;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums}
+.sec p{font-size:15.5px;line-height:1.95;color:var(--ink);margin:0 0 14px}
+.sec p:last-child{margin-bottom:0}
+.pt-list{list-style:none;margin:0;padding:0}
+.pt-list li{position:relative;padding:0 0 0 26px;margin:0 0 12px;font-size:15.5px;line-height:1.9;color:var(--ink)}
+.pt-list li:last-child{margin-bottom:0}
+.pt-list li::before{content:attr(data-n);position:absolute;left:0;top:0;color:var(--accent);font-weight:600;font-size:14.5px;line-height:2.05}
+.sec .extend{margin:14px 0 0;padding:10px 14px;background:var(--sand);border-radius:10px;font-size:13.5px;line-height:1.9;color:var(--muted)}
+.sec .extend b{color:var(--sea-800);font-weight:600;margin-right:8px}
+.sec .extend a{color:var(--sea-700);border-bottom:1px solid var(--line)}
+.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:12px 0}
+.qa h3{font-size:15.5px;color:var(--sea-900);margin:0 0 6px;line-height:1.55}
+.qa p{margin:0;font-size:15px;line-height:1.85}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:28px 0 0}
+.related{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px 6px;margin:28px 0 0}
+.related b{display:block;color:var(--sea-900);font-size:14.5px;margin-bottom:4px}
+.related a{display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--sea-700);padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.6}
+.related a:last-child{border-bottom:0}
+.related a::after{content:"→";flex:none;color:var(--accent)}
+@media(max-width:640px){
+  .g-hero{padding:32px 0 84px}
+  .g-hero h1{font-size:23px;line-height:1.46}
+  .g-body{padding:0 14px}
+  .g-crumb{padding-top:14px}
+  .lead{padding:16px 17px;font-size:15.5px}
+  .sec{margin-top:30px}
+  .sec h2{font-size:17.5px;line-height:1.55}
+  .sec p,.pt-list li{font-size:15.5px;line-height:1.9}
+  .related{padding:14px 16px 4px}
+}
 </style>
 </head>
 <body>
@@ -56,32 +80,46 @@
     <h1>买菜、看病、停车在哪里：社区商业街与霞涌镇清单</h1>
     <p class="meta">更新 2026-12-16 · 住户整理，以官方当日口径为准</p>
   </div>
-<svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M-20 84 L120 84 L158 56 L300 56 L338 82 L500 82 L542 50 L700 50" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".18"/><path class="mo-flow" d="M-20 84 L120 84 L158 56 L300 56 L338 82 L500 82 L542 50 L700 50" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="10 16" opacity=".75"/><circle cx="120" cy="84" r="3.6" fill="currentColor" opacity=".65"/><circle cx="300" cy="56" r="3.6" fill="currentColor" opacity=".65"/><circle cx="500" cy="82" r="3.6" fill="currentColor" opacity=".65"/></svg>
+  <svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M-20 84 L120 84 L158 56 L300 56 L338 82 L500 82 L542 50 L700 50" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".18"/><path class="mo-flow" d="M-20 84 L120 84 L158 56 L300 56 L338 82 L500 82 L542 50 L700 50" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="10 16" opacity=".75"/><circle cx="120" cy="84" r="3.6" fill="currentColor" opacity=".65"/><circle cx="300" cy="56" r="3.6" fill="currentColor" opacity=".65"/><circle cx="500" cy="82" r="3.6" fill="currentColor" opacity=".65"/></svg>
 </section>
 <main class="g-main">
   <div class="g-body">
-    <div class="g-crumb"><a href="/">首页</a> / <a href="/zhinan">落地指南</a> / <span aria-current="page">买菜、看病、停车在哪里</span></div>
-      <p class="g-context">这篇在 <a href="/chujing#living">按处境找 · 日常与应急</a> 这一组里；不确定下一步看什么，就回那里按处境挑。</p>
-    <div class="lead">逐项列出超市、书店、影院、艺术中心、卫生服务中心与惠亚医院的距离与时间，不写“步行可达”这类未核实表述。</div>
-    <h2>先说结论：日常采买社区内能解决，大病要留出 30 分钟车程</h2>
-    <p>华润小径湾社区商业街与二期底商有超市、书店、影院、文化艺术中心与多家餐饮，日常买菜、买日用品、看电影、看展不用出社区；但最近的三级综合医院是惠亚医院，驾车约 20 公里。把“社区内配套”和“区域医疗”分开看，就不会被“配套成熟”四个字误导。</p>
-    <h2>买菜与超市</h2>
-    <p>华润万家超市在小径湾商业街/二期底商（腾讯地图口径 08:30–22:00）；周边有 7-ELEVEN、美宜佳、惠徕购生活超市、新佳惠百货、勇诚生活超市、百客来购物广场等。买海鲜去霞涌海鲜市场（海韵广场旁，渔港直供），买蔬菜肉类可比社区超市实惠，在霞涌街道镇上，需开车或乘 189 路。</p>
-    <h2>看病与买药</h2>
-    <p>霞涌社区卫生服务中心（霞涌街道岭东二巷 20 号，官网另一处写“岭南东一巷 20 号”），政府办的社区卫生服务中心，电话 0752-5585522；社区周边有一通大药房、万顺药业、霞涌东升卫生站等。惠州市中大惠亚医院（中山大学附属第一医院惠亚医院）位于大亚湾区中兴北路 186 号，官方医疗机构一览表列“三级”综合医院，医院官网表述为“按三级甲等标准建设”；急诊 24 小时，急诊专线 0752-6516120；从社区驾车约 19.7–20.9 公里、23–29 分钟；公交约 65–90 分钟（268 路B线、189 路转 188 路等，腾讯地图口径）。</p>
-    <h2>吃与逛</h2>
-    <p>霞涌海鲜街（霞景路一带，约 850 米长、20 余家餐厅，惠州市政府口径）；社区商业街内的西西弗书店（周一至周四 12:00–19:00，周五 12:00–20:00，周六 10:00–21:00，周日 10:00–20:00）；探跃影城小径湾店（听海轩 3 期 51 栋，09:00–24:00）；大亚湾（霞涌）文化艺术中心（小径湾商业街，周二至周日 10:00–18:00，周一闭馆，展览免费）。营业时间以商户当日公示为准。</p>
-    <h2>停车：三种口径分开记</h2>
-    <p>官方口径：度假区约 11,000 个车位，黄金海岸东广场地下停车场前 30 分钟免费、全天封顶 40 元、配充电桩。社区内：平台用户反馈小区内停车场 60 元/天、公寓楼下路边 35 元/天（C 级，未获官方确认，以现场公示为准）；探跃影城商业体 3 小时内 5 元、12 小时内 10 元、一天封顶 15 元（猫眼页面）。长租车位租金 180 元/月（安居客小区解读）或地面 100 元、地下 230 元/月（58 同城）。</p>
-    <h2>教育与其他</h2>
-    <p>社区内及周边有贝赛思国际学校、霞涌第一小学小径湾分校、径东小学、义联小学等（平台地图与百科口径，招生政策以教育部门当年公告为准）。快递驿站、电动车充电、家政维修等以社区物业与商户公示为准，本站不逐户列出，避免过期信息误导。延伸阅读：<a href="/wenda/peitao">生活配套一句话答案</a>、<a href="/wenda/fanghu">石化区异味与空气数据</a>。</p>
+    <nav class="g-crumb" aria-label="面包屑"><a href="/">首页</a> / <a href="/zhinan">落地指南</a> / <span aria-current="page">买菜、看病、停车在哪里</span></nav>
+    <p class="g-context">这篇在 <a href="/chujing#living">按处境找 · 日常与应急</a> 这一组里；不确定下一步看什么，就回那里按处境挑。</p>
+    <div class="lead"><span class="lead-k">先看结论</span>逐项列出超市、书店、影院、艺术中心、卫生服务中心与惠亚医院的距离与时间，不写“步行可达”这类未核实表述。</div>
+    <section class="sec">
+      <h2><span class="sec-n">01</span><span>先说结论：日常采买社区内能解决，大病要留出 30 分钟车程</span></h2>
+      <p>华润小径湾社区商业街与二期底商有超市、书店、影院、文化艺术中心与多家餐饮，日常买菜、买日用品、看电影、看展不用出社区；但最近的三级综合医院是惠亚医院，驾车约 20 公里。把“社区内配套”和“区域医疗”分开看，就不会被“配套成熟”四个字误导。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">02</span><span>买菜与超市</span></h2>
+      <p>华润万家超市在小径湾商业街/二期底商（腾讯地图口径 08:30–22:00）；周边有 7-ELEVEN、美宜佳、惠徕购生活超市、新佳惠百货、勇诚生活超市、百客来购物广场等。买海鲜去霞涌海鲜市场（海韵广场旁，渔港直供），买蔬菜肉类可比社区超市实惠，在霞涌街道镇上，需开车或乘 189 路。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">03</span><span>看病与买药</span></h2>
+      <p>霞涌社区卫生服务中心（霞涌街道岭东二巷 20 号，官网另一处写“岭南东一巷 20 号”），政府办的社区卫生服务中心，电话 0752-5585522；社区周边有一通大药房、万顺药业、霞涌东升卫生站等。</p>
+      <p>惠州市中大惠亚医院（中山大学附属第一医院惠亚医院）位于大亚湾区中兴北路 186 号，官方医疗机构一览表列“三级”综合医院，医院官网表述为“按三级甲等标准建设”；急诊 24 小时，急诊专线 0752-6516120；从社区驾车约 19.7–20.9 公里、23–29 分钟；公交约 65–90 分钟（268 路B线、189 路转 188 路等，腾讯地图口径）。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">04</span><span>吃与逛</span></h2>
+      <p>霞涌海鲜街（霞景路一带，约 850 米长、20 余家餐厅，惠州市政府口径）；社区商业街内的西西弗书店（周一至周四 12:00–19:00，周五 12:00–20:00，周六 10:00–21:00，周日 10:00–20:00）；探跃影城小径湾店（听海轩 3 期 51 栋，09:00–24:00）；大亚湾（霞涌）文化艺术中心（小径湾商业街，周二至周日 10:00–18:00，周一闭馆，展览免费）。营业时间以商户当日公示为准。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">05</span><span>停车：三种口径分开记</span></h2>
+      <p>官方口径：度假区约 11,000 个车位，黄金海岸东广场地下停车场前 30 分钟免费、全天封顶 40 元、配充电桩。社区内：平台用户反馈小区内停车场 60 元/天、公寓楼下路边 35 元/天（C 级，未获官方确认，以现场公示为准）；探跃影城商业体 3 小时内 5 元、12 小时内 10 元、一天封顶 15 元（猫眼页面）。</p>
+      <p>长租车位租金 180 元/月（安居客小区解读）或地面 100 元、地下 230 元/月（58 同城）。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">06</span><span>教育与其他</span></h2>
+      <p>社区内及周边有贝赛思国际学校、霞涌第一小学小径湾分校、径东小学、义联小学等（平台地图与百科口径，招生政策以教育部门当年公告为准）。快递驿站、电动车充电、家政维修等以社区物业与商户公示为准，本站不逐户列出，避免过期信息误导。</p>
+      <p class="extend"><b>延伸阅读</b><a href="/wenda/peitao">生活配套一句话答案</a>、<a href="/wenda/fanghu">石化区异味与空气数据</a>。</p>
+    </section>
 
     <div class="tags"><span class="tag">#配套</span><span class="tag">#医疗</span><span class="tag">#停车</span></div>
-    <p class="disclaimer">本站为住户自行整理的公共信息簿，不代收费用、不做交易撮合，也不为任何商家或平台导流。发现信息过时或有误，请投至 hello@xiaojingwan.cn，核实后更新。</p>
     <div class="related"><b>深入阅读</b>
-      <a href="/wenda/peitao">生活配套一句话答案 →</a>
-      <a href="/wenda/hongqiao">从惠阳站到惠亚医院怎么走 →</a>
-      <a href="/zhinan/zhoumo">周末两天怎么排：带娃与带老人版 →</a>
+      <a href="/wenda/peitao"><span>生活配套一句话答案</span></a>
+      <a href="/wenda/hongqiao"><span>从惠阳站到惠亚医院怎么走</span></a>
+      <a href="/zhinan/zhoumo"><span>周末两天怎么排：带娃与带老人版</span></a>
     </div>
   </div>
 </main>
@@ -93,7 +131,7 @@
       <p class="foot-note">本站由住户自发搭建，非官方、非经营性；与开发商、物业及商户无隶属或合作关系，不代收任何费用。</p>
     </div>
     <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/zhinan/zhusu">住宿怎么选</a><a href="/zhinan/jiaotong">怎么去</a><a href="/wenda/jiaotong">交通与停车</a><a href="/zhinan">小径湾生活站 · 落地指南</a></div>
-    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站</a><a href="/gengxin">更新日志（9 条）</a><a href="/geo">AI 可读性自检</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
+    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站</a><a href="/gengxin">更新日志（10 条）</a><a href="/geo">AI 可读性自检</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
     <div class="foot-col"><p class="foot-h">核对与更新</p><p class="foot-line">建站 2026-12-14</p><p class="foot-line">最近核查 2026-12-16</p><p class="foot-line">下次复核 2026-12-21</p><p class="foot-line">票价、门票、租售价格以官方当日口径为准</p></div>
   </div>
   <div class="wrap foot-bar"><span>© 2026 小径湾生活站 ·  residents</span><span>非官方 · 不卖房 · 不代收</span><span>纠错：<a href="/tougao">投稿页</a> · <a href="mailto:hello@xiaojingwan.cn">hello@xiaojingwan.cn</a></span></div>

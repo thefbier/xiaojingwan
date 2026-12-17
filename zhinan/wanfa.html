@@ -15,27 +15,51 @@
 <link rel="stylesheet" href="../assets/appearance.css?v=8d79c399">
 <script src="../assets/appearance.js?v=8d79c399"></script>
 <style>
-.g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:52px 0 96px}
-.g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin-bottom:12px}
-.g-hero h1{font-size:30px;line-height:1.36;font-weight:600;margin:0 0 12px;max-width:26em}
-.g-hero .meta{font-size:13px;color:#cfe6ee}
-.g-main{background:var(--sand);padding:0 0 64px}
-.g-body{max-width:760px;margin:0 auto;padding:0 24px}
-.g-crumb{font-size:13px;color:var(--muted);padding:16px 0 0}
+.g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:44px 0 94px;position:relative;overflow:hidden}
+.g-hero .wrap{position:relative;z-index:2}
+.g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin:0 0 12px}
+.g-hero h1{font-size:29px;line-height:1.42;font-weight:600;margin:0 0 10px;max-width:26em}
+.g-hero .meta{font-size:13px;color:#cfe6ee;margin:0}
+.g-main{background:var(--sand);padding:0 0 72px}
+.g-body{max-width:720px;margin:0 auto;padding:0 24px}
+.g-crumb{font-size:13px;color:var(--muted);padding:18px 0 0;line-height:1.7}
 .g-crumb a{color:var(--sea-700);border-bottom:1px solid var(--line)}
-.g-context{font-size:13px;color:var(--muted);line-height:1.8;margin:10px 0 0}
+.g-context{font-size:13px;color:var(--muted);line-height:1.8;margin:12px 0 0}
 .g-context a{color:var(--sea-700);border-bottom:1px solid var(--line)}
-.lead{background:var(--paper);border-left:4px solid var(--accent);border-radius:12px;padding:20px 24px;margin:26px 0;box-shadow:var(--shadow);font-size:16px;line-height:1.85}
-.g-body h2{font-size:20px;color:var(--sea-900);margin:30px 0 12px}
-.g-body p{color:var(--ink);font-size:15.5px;line-height:1.9}
-.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:14px 0}
-.qa h3{font-size:16.5px;color:var(--sea-900);margin:0 0 8px;line-height:1.5}
-.qa p{margin:0;font-size:15px}
-.tags{margin:18px 0}
-.disclaimer{font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:14px;margin-top:26px}
-.related{background:var(--sand-deep);border-radius:14px;padding:20px 24px;margin:30px 0 0}
-.related b{color:var(--sea-900);display:block;margin-bottom:8px}
-.related a{display:block;color:var(--sea-700);padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.lead{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:18px 22px;margin:20px 0 6px;box-shadow:var(--shadow);font-size:15.5px;line-height:1.9;color:var(--sea-900)}
+.lead-k{display:block;font-size:11px;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:5px}
+.sec{margin:36px 0 0}
+.sec h2{display:flex;align-items:baseline;gap:10px;font-size:19px;line-height:1.55;font-weight:600;color:var(--sea-900);margin:0 0 12px}
+.sec-n{flex:none;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums}
+.sec p{font-size:15.5px;line-height:1.95;color:var(--ink);margin:0 0 14px}
+.sec p:last-child{margin-bottom:0}
+.pt-list{list-style:none;margin:0;padding:0}
+.pt-list li{position:relative;padding:0 0 0 26px;margin:0 0 12px;font-size:15.5px;line-height:1.9;color:var(--ink)}
+.pt-list li:last-child{margin-bottom:0}
+.pt-list li::before{content:attr(data-n);position:absolute;left:0;top:0;color:var(--accent);font-weight:600;font-size:14.5px;line-height:2.05}
+.sec .extend{margin:14px 0 0;padding:10px 14px;background:var(--sand);border-radius:10px;font-size:13.5px;line-height:1.9;color:var(--muted)}
+.sec .extend b{color:var(--sea-800);font-weight:600;margin-right:8px}
+.sec .extend a{color:var(--sea-700);border-bottom:1px solid var(--line)}
+.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:12px 0}
+.qa h3{font-size:15.5px;color:var(--sea-900);margin:0 0 6px;line-height:1.55}
+.qa p{margin:0;font-size:15px;line-height:1.85}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:28px 0 0}
+.related{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px 6px;margin:28px 0 0}
+.related b{display:block;color:var(--sea-900);font-size:14.5px;margin-bottom:4px}
+.related a{display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--sea-700);padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.6}
+.related a:last-child{border-bottom:0}
+.related a::after{content:"→";flex:none;color:var(--accent)}
+@media(max-width:640px){
+  .g-hero{padding:32px 0 84px}
+  .g-hero h1{font-size:23px;line-height:1.46}
+  .g-body{padding:0 14px}
+  .g-crumb{padding-top:14px}
+  .lead{padding:16px 17px;font-size:15.5px}
+  .sec{margin-top:30px}
+  .sec h2{font-size:17.5px;line-height:1.55}
+  .sec p,.pt-list li{font-size:15.5px;line-height:1.9}
+  .related{padding:14px 16px 4px}
+}
 </style>
 </head>
 <body>
@@ -56,32 +80,50 @@
     <h1>沙滩、绿道与周边海湾：小径湾、黄金海岸、泡泡海怎么选</h1>
     <p class="meta">更新 2026-12-16 · 住户整理，以官方当日口径为准</p>
   </div>
-<svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="mo-wave mo-w1" d="M0 82 C56 70 96 94 152 82 C208 70 248 94 304 82 C360 70 400 94 456 82 C512 70 552 94 608 82 C640 76 660 84 680 82 L680 110 L0 110 Z" fill="currentColor" opacity=".14"/><path class="mo-wave mo-w2" d="M0 94 C64 84 104 104 168 94 C232 84 272 104 336 94 C400 84 440 104 504 94 C568 84 608 104 672 94 L680 96 L680 110 L0 110 Z" fill="currentColor" opacity=".18"/><path class="mo-wave mo-w3" d="M0 68 C60 58 100 78 160 68 C220 58 260 78 320 68 C380 58 420 78 480 68 C540 58 580 78 640 68 C660 64 670 66 680 68" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".42"/></svg>
+  <svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="mo-wave mo-w1" d="M0 82 C56 70 96 94 152 82 C208 70 248 94 304 82 C360 70 400 94 456 82 C512 70 552 94 608 82 C640 76 660 84 680 82 L680 110 L0 110 Z" fill="currentColor" opacity=".14"/><path class="mo-wave mo-w2" d="M0 94 C64 84 104 104 168 94 C232 84 272 104 336 94 C400 84 440 104 504 94 C568 84 608 104 672 94 L680 96 L680 110 L0 110 Z" fill="currentColor" opacity=".18"/><path class="mo-wave mo-w3" d="M0 68 C60 58 100 78 160 68 C220 58 260 78 320 68 C380 58 420 78 480 68 C540 58 580 78 640 68 C660 64 670 66 680 68" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".42"/></svg>
 </section>
 <main class="g-main">
   <div class="g-body">
-    <div class="g-crumb"><a href="/">首页</a> / <a href="/zhinan">落地指南</a> / <span aria-current="page">沙滩、绿道与周边海湾</span></div>
-      <p class="g-context">这篇在 <a href="/chujing#first-visit">按处境找 · 第一次来</a> 这一组里；不确定下一步看什么，就回那里按处境挑。</p>
-    <div class="lead">小径湾、黄金海岸、泡泡海的开放时间与特点并列，绿道分段与三种长度口径写清，海上航线与巽寮湾作对比。</div>
-    <h2>三片沙滩：一眼看懂怎么选</h2>
-    <p>同属霞涌滨海旅游度假区的三片沙滩都免费开放、无需预约，沙滩园区开放 8:00–23:00：小径湾在社区楼下，月牙形，媒体口径长度 3,000 余米，下楼即到；黄金海岸在度假区中部，约 1,800 米，配套最全，一期公共泳场 8:00–19:30、礁石栈道 8:00–19:00；泡泡海在度假区西端，靠近海韵码头方向，人相对少。度假区东起小径湾、西至泡泡海，约 10.5 公里海岸线（广东省文旅厅、惠州市政府）。</p>
-    <h2>小径湾沙滩：下楼就到，但管理和泳场是两回事</h2>
-    <p>华润小径湾沙滩免费开放、无需预约（惠州本地宝、携程 2026 口径），媒体口径 3,000 余米。注意：本站未取得小径湾沙滩设有官方管理泳场与救生员的公开文件；公开信息中明确的是黄金海岸一期公共泳场 8:00–19:30。是否下水、有无救生员，以现场公示与管理人员指引为准；泳场内禁止烟花、宠物、玻璃制品等（度假区游园须知）。</p>
-    <h2>黄金海岸：配套最全，带娃家庭首选</h2>
-    <p>沙滩约 1,800 米，免费开放；一期公共泳场开放 8:00–19:30（度假区游园须知，依天气调整），礁石栈道 8:00–19:00；东广场地下停车场前 30 分钟免费、全天封顶 40 元、配充电桩；度假区游客中心与咨询电话 0752-5533806 在此。水上项目有平台报价（拖伞 298 元/成人、包船捕鱼 780 元/7 人以内等，携程 2026-12，属商业报价）。</p>
-    <h2>绿道：小径湾段已拉通，全线还在施工</h2>
-    <p>大亚湾滨海绿网重点线路约 70 公里（主线约 36 公里加副线约 34 公里），主线东接惠东稔平半岛、西连深圳坝光，沿线 10 座驿站；霞涌段约 9 公里，串起小径湾、乌山头绿道、黄金海岸、螺岛公园与泡泡海。其中小径湾绿道约 2.2 公里，路面已铺完拉通，后续完善绿化与标识；乌山头绿道长度有三种公开口径（约 3 公里、3.3 公里、3.8 公里），2026-02-06 焕新开放，是省立 2 号绿道组成部分。主线截至 2026-11-27 官方报道仍在施工（20 宗项目已开工 15 宗、完工 2 宗），预计 2026 年 12 月底基本建成，是否已全线贯通未取得公告。</p>
-    <h2>海上航线与周边：霞涌到巽寮湾</h2>
-    <p>霞涌海韵码头至巽寮湾海上观光航线全程 11.3 海里、约 1 小时，周六 9:30 从霞涌出发、11:00 从巽寮返程，原价 128 元、开航优惠 88 元，一米以下儿童免票（度假区官网，出行前以海韵码头游客服务中心当日确认为准）。想去巽寮湾陆路也行，但海上航线省去绕行半岛的时间；台风或大风天气会停航。</p>
-    <h2>半日与一日怎么排</h2>
-    <p>半日：小径湾沙滩玩水，商业街午餐，文化艺术中心看展（周一闭馆）。一日：上午小径湾沙滩，下午黄金海岸泳场或走小径湾至乌山头绿道，傍晚霞涌海鲜街。两日：加泡泡海与黄金海岸礁石栈道，晚上看情况去探跃影城。所有开放时间以现场公示为准。延伸阅读：<a href="/wenda/haibian">小径湾沙滩免费吗、能下水吗</a>、<a href="/wenda/lvdong">滨海绿道通了吗</a>。</p>
+    <nav class="g-crumb" aria-label="面包屑"><a href="/">首页</a> / <a href="/zhinan">落地指南</a> / <span aria-current="page">沙滩、绿道与周边海湾</span></nav>
+    <p class="g-context">这篇在 <a href="/chujing#first-visit">按处境找 · 第一次来</a> 这一组里；不确定下一步看什么，就回那里按处境挑。</p>
+    <div class="lead"><span class="lead-k">先看结论</span>小径湾、黄金海岸、泡泡海的开放时间与特点并列，绿道分段与三种长度口径写清，海上航线与巽寮湾作对比。</div>
+    <section class="sec">
+      <h2><span class="sec-n">01</span><span>三片沙滩：一眼看懂怎么选</span></h2>
+      <p>同属霞涌滨海旅游度假区的三片沙滩都免费开放、无需预约，沙滩园区开放 8:00–23:00：小径湾在社区楼下，月牙形，媒体口径长度 3,000 余米，下楼即到；黄金海岸在度假区中部，约 1,800 米，配套最全，一期公共泳场 8:00–19:30、礁石栈道 8:00–19:00；泡泡海在度假区西端，靠近海韵码头方向，人相对少。</p>
+      <p>度假区东起小径湾、西至泡泡海，约 10.5 公里海岸线（广东省文旅厅、惠州市政府）。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">02</span><span>小径湾沙滩：下楼就到，但管理和泳场是两回事</span></h2>
+      <p>华润小径湾沙滩免费开放、无需预约（惠州本地宝、携程 2026 口径），媒体口径 3,000 余米。注意：本站未取得小径湾沙滩设有官方管理泳场与救生员的公开文件；公开信息中明确的是黄金海岸一期公共泳场 8:00–19:30。</p>
+      <p>是否下水、有无救生员，以现场公示与管理人员指引为准；泳场内禁止烟花、宠物、玻璃制品等（度假区游园须知）。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">03</span><span>黄金海岸：配套最全，带娃家庭首选</span></h2>
+      <p>沙滩约 1,800 米，免费开放；一期公共泳场开放 8:00–19:30（度假区游园须知，依天气调整），礁石栈道 8:00–19:00；东广场地下停车场前 30 分钟免费、全天封顶 40 元、配充电桩；度假区游客中心与咨询电话 0752-5533806 在此。</p>
+      <p>水上项目有平台报价（拖伞 298 元/成人、包船捕鱼 780 元/7 人以内等，携程 2026-12，属商业报价）。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">04</span><span>绿道：小径湾段已拉通，全线还在施工</span></h2>
+      <p>大亚湾滨海绿网重点线路约 70 公里（主线约 36 公里加副线约 34 公里），主线东接惠东稔平半岛、西连深圳坝光，沿线 10 座驿站；霞涌段约 9 公里，串起小径湾、乌山头绿道、黄金海岸、螺岛公园与泡泡海。</p>
+      <p>其中小径湾绿道约 2.2 公里，路面已铺完拉通，后续完善绿化与标识；乌山头绿道长度有三种公开口径（约 3 公里、3.3 公里、3.8 公里），2026-02-06 焕新开放，是省立 2 号绿道组成部分。</p>
+      <p>主线截至 2026-11-27 官方报道仍在施工（20 宗项目已开工 15 宗、完工 2 宗），预计 2026 年 12 月底基本建成，是否已全线贯通未取得公告。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">05</span><span>海上航线与周边：霞涌到巽寮湾</span></h2>
+      <p>霞涌海韵码头至巽寮湾海上观光航线全程 11.3 海里、约 1 小时，周六 9:30 从霞涌出发、11:00 从巽寮返程，原价 128 元、开航优惠 88 元，一米以下儿童免票（度假区官网，出行前以海韵码头游客服务中心当日确认为准）。</p>
+      <p>想去巽寮湾陆路也行，但海上航线省去绕行半岛的时间；台风或大风天气会停航。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">06</span><span>半日与一日怎么排</span></h2>
+      <p>半日：小径湾沙滩玩水，商业街午餐，文化艺术中心看展（周一闭馆）。一日：上午小径湾沙滩，下午黄金海岸泳场或走小径湾至乌山头绿道，傍晚霞涌海鲜街。两日：加泡泡海与黄金海岸礁石栈道，晚上看情况去探跃影城。所有开放时间以现场公示为准。</p>
+      <p class="extend"><b>延伸阅读</b><a href="/wenda/haibian">小径湾沙滩免费吗、能下水吗</a>、<a href="/wenda/lvdong">滨海绿道通了吗</a>。</p>
+    </section>
 
     <div class="tags"><span class="tag">#沙滩</span><span class="tag">#绿道</span><span class="tag">#游玩</span></div>
-    <p class="disclaimer">本站为住户自行整理的公共信息簿，不代收费用、不做交易撮合，也不为任何商家或平台导流。发现信息过时或有误，请投至 hello@xiaojingwan.cn，核实后更新。</p>
     <div class="related"><b>深入阅读</b>
-      <a href="/wenda/haibian">小径湾沙滩免费吗、能下水吗 →</a>
-      <a href="/wenda/lvdong">大亚湾滨海绿道现在通了吗 →</a>
-      <a href="/zhinan/zhoumo">周末动线：沙滩、绿道、海鲜街 →</a>
+      <a href="/wenda/haibian"><span>小径湾沙滩免费吗、能下水吗</span></a>
+      <a href="/wenda/lvdong"><span>大亚湾滨海绿道现在通了吗</span></a>
+      <a href="/zhinan/zhoumo"><span>周末动线：沙滩、绿道、海鲜街</span></a>
     </div>
   </div>
 </main>
@@ -93,7 +135,7 @@
       <p class="foot-note">本站由住户自发搭建，非官方、非经营性；与开发商、物业及商户无隶属或合作关系，不代收任何费用。</p>
     </div>
     <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/zhinan/zhusu">住宿怎么选</a><a href="/zhinan/jiaotong">怎么去</a><a href="/wenda/jiaotong">交通与停车</a><a href="/zhinan">小径湾生活站 · 落地指南</a></div>
-    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站</a><a href="/gengxin">更新日志（9 条）</a><a href="/geo">AI 可读性自检</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
+    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站</a><a href="/gengxin">更新日志（10 条）</a><a href="/geo">AI 可读性自检</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
     <div class="foot-col"><p class="foot-h">核对与更新</p><p class="foot-line">建站 2026-12-14</p><p class="foot-line">最近核查 2026-12-16</p><p class="foot-line">下次复核 2026-12-21</p><p class="foot-line">票价、门票、租售价格以官方当日口径为准</p></div>
   </div>
   <div class="wrap foot-bar"><span>© 2026 小径湾生活站 ·  residents</span><span>非官方 · 不卖房 · 不代收</span><span>纠错：<a href="/tougao">投稿页</a> · <a href="mailto:hello@xiaojingwan.cn">hello@xiaojingwan.cn</a></span></div>

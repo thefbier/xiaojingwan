@@ -15,27 +15,51 @@
 <link rel="stylesheet" href="../assets/appearance.css?v=8d79c399">
 <script src="../assets/appearance.js?v=8d79c399"></script>
 <style>
-.g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:52px 0 96px}
-.g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin-bottom:12px}
-.g-hero h1{font-size:30px;line-height:1.36;font-weight:600;margin:0 0 12px;max-width:26em}
-.g-hero .meta{font-size:13px;color:#cfe6ee}
-.g-main{background:var(--sand);padding:0 0 64px}
-.g-body{max-width:760px;margin:0 auto;padding:0 24px}
-.g-crumb{font-size:13px;color:var(--muted);padding:16px 0 0}
+.g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:44px 0 94px;position:relative;overflow:hidden}
+.g-hero .wrap{position:relative;z-index:2}
+.g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin:0 0 12px}
+.g-hero h1{font-size:29px;line-height:1.42;font-weight:600;margin:0 0 10px;max-width:26em}
+.g-hero .meta{font-size:13px;color:#cfe6ee;margin:0}
+.g-main{background:var(--sand);padding:0 0 72px}
+.g-body{max-width:720px;margin:0 auto;padding:0 24px}
+.g-crumb{font-size:13px;color:var(--muted);padding:18px 0 0;line-height:1.7}
 .g-crumb a{color:var(--sea-700);border-bottom:1px solid var(--line)}
-.g-context{font-size:13px;color:var(--muted);line-height:1.8;margin:10px 0 0}
+.g-context{font-size:13px;color:var(--muted);line-height:1.8;margin:12px 0 0}
 .g-context a{color:var(--sea-700);border-bottom:1px solid var(--line)}
-.lead{background:var(--paper);border-left:4px solid var(--accent);border-radius:12px;padding:20px 24px;margin:26px 0;box-shadow:var(--shadow);font-size:16px;line-height:1.85}
-.g-body h2{font-size:20px;color:var(--sea-900);margin:30px 0 12px}
-.g-body p{color:var(--ink);font-size:15.5px;line-height:1.9}
-.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:14px 0}
-.qa h3{font-size:16.5px;color:var(--sea-900);margin:0 0 8px;line-height:1.5}
-.qa p{margin:0;font-size:15px}
-.tags{margin:18px 0}
-.disclaimer{font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:14px;margin-top:26px}
-.related{background:var(--sand-deep);border-radius:14px;padding:20px 24px;margin:30px 0 0}
-.related b{color:var(--sea-900);display:block;margin-bottom:8px}
-.related a{display:block;color:var(--sea-700);padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.lead{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:18px 22px;margin:20px 0 6px;box-shadow:var(--shadow);font-size:15.5px;line-height:1.9;color:var(--sea-900)}
+.lead-k{display:block;font-size:11px;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:5px}
+.sec{margin:36px 0 0}
+.sec h2{display:flex;align-items:baseline;gap:10px;font-size:19px;line-height:1.55;font-weight:600;color:var(--sea-900);margin:0 0 12px}
+.sec-n{flex:none;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums}
+.sec p{font-size:15.5px;line-height:1.95;color:var(--ink);margin:0 0 14px}
+.sec p:last-child{margin-bottom:0}
+.pt-list{list-style:none;margin:0;padding:0}
+.pt-list li{position:relative;padding:0 0 0 26px;margin:0 0 12px;font-size:15.5px;line-height:1.9;color:var(--ink)}
+.pt-list li:last-child{margin-bottom:0}
+.pt-list li::before{content:attr(data-n);position:absolute;left:0;top:0;color:var(--accent);font-weight:600;font-size:14.5px;line-height:2.05}
+.sec .extend{margin:14px 0 0;padding:10px 14px;background:var(--sand);border-radius:10px;font-size:13.5px;line-height:1.9;color:var(--muted)}
+.sec .extend b{color:var(--sea-800);font-weight:600;margin-right:8px}
+.sec .extend a{color:var(--sea-700);border-bottom:1px solid var(--line)}
+.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:12px 0}
+.qa h3{font-size:15.5px;color:var(--sea-900);margin:0 0 6px;line-height:1.55}
+.qa p{margin:0;font-size:15px;line-height:1.85}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:28px 0 0}
+.related{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px 6px;margin:28px 0 0}
+.related b{display:block;color:var(--sea-900);font-size:14.5px;margin-bottom:4px}
+.related a{display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--sea-700);padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.6}
+.related a:last-child{border-bottom:0}
+.related a::after{content:"→";flex:none;color:var(--accent)}
+@media(max-width:640px){
+  .g-hero{padding:32px 0 84px}
+  .g-hero h1{font-size:23px;line-height:1.46}
+  .g-body{padding:0 14px}
+  .g-crumb{padding-top:14px}
+  .lead{padding:16px 17px;font-size:15.5px}
+  .sec{margin-top:30px}
+  .sec h2{font-size:17.5px;line-height:1.55}
+  .sec p,.pt-list li{font-size:15.5px;line-height:1.9}
+  .related{padding:14px 16px 4px}
+}
 </style>
 </head>
 <body>
@@ -56,32 +80,49 @@
     <h1>这里到底适合长住还是周末来</h1>
     <p class="meta">更新 2026-12-16 · 住户整理，以官方当日口径为准</p>
   </div>
-<svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="mo-wave mo-w1" d="M0 82 C56 70 96 94 152 82 C208 70 248 94 304 82 C360 70 400 94 456 82 C512 70 552 94 608 82 C640 76 660 84 680 82 L680 110 L0 110 Z" fill="currentColor" opacity=".14"/><path class="mo-wave mo-w2" d="M0 94 C64 84 104 104 168 94 C232 84 272 104 336 94 C400 84 440 104 504 94 C568 84 608 104 672 94 L680 96 L680 110 L0 110 Z" fill="currentColor" opacity=".18"/><path class="mo-wave mo-w3" d="M0 68 C60 58 100 78 160 68 C220 58 260 78 320 68 C380 58 420 78 480 68 C540 58 580 78 640 68 C660 64 670 66 680 68" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".42"/></svg>
+  <svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="mo-wave mo-w1" d="M0 82 C56 70 96 94 152 82 C208 70 248 94 304 82 C360 70 400 94 456 82 C512 70 552 94 608 82 C640 76 660 84 680 82 L680 110 L0 110 Z" fill="currentColor" opacity=".14"/><path class="mo-wave mo-w2" d="M0 94 C64 84 104 104 168 94 C232 84 272 104 336 94 C400 84 440 104 504 94 C568 84 608 104 672 94 L680 96 L680 110 L0 110 Z" fill="currentColor" opacity=".18"/><path class="mo-wave mo-w3" d="M0 68 C60 58 100 78 160 68 C220 58 260 78 320 68 C380 58 420 78 480 68 C540 58 580 78 640 68 C660 64 670 66 680 68" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".42"/></svg>
 </section>
 <main class="g-main">
   <div class="g-body">
-    <div class="g-crumb"><a href="/">首页</a> / <a href="/zhinan">落地指南</a> / <span aria-current="page">这里到底适合长住还是周末来</span></div>
-      <p class="g-context">这篇在 <a href="/chujing#stay">按处境找 · 住久一点</a> 这一组里；不确定下一步看什么，就回那里按处境挑。</p>
-    <div class="lead">把临深通勤、商业配套与淡旺季差异分开写，不混用日租与月租口径。</div>
-    <h2>结论：周末度假很成熟，长住要看能否接受“小镇节奏”</h2>
-    <p>小径湾是华润在霞涌街道开发的滨海社区，定位是城市型滨海第二居所，同时是霞涌省级旅游度假区的东起点。周末来：下楼是沙滩，商业街有超市、书店、影院、艺术中心，两三天足够。长住：日常采买、看病、通勤都要按“霞涌街道”的实际距离算，不能按“深圳后花园”的想象算。</p>
-    <h2>周末来：两天一夜的体验是完整的</h2>
-    <p>沙滩免费开放、园区 8:00–23:00，社区商业街餐饮与超市能覆盖基本需求；旁边就是大亚湾滨海绿网的小径湾段（约 2.2 公里，路面已拉通）和乌山头绿道。深圳市区自驾约 1.5–2 小时（平台用户反馈口径，C 级）。适合周五晚或周六早出发、周日午前返程。</p>
-    <h2>长住：先看这四件事能不能接受</h2>
-    <p>①月租门槛：长租多半年或一年起租、押二付一，短租一居挂牌 4,300–4,600 元/月，长租一室挂牌 1,200–1,800 元/月，差价要靠“住得久”摊平；②医疗：最近的三级综合医院是惠亚医院，驾车约 20 公里、23–29 分钟，社区周边有霞涌社区卫生服务中心和药店；③工作：本地以旅游服务与物业岗位为主，不适合每日通勤深圳，更适合远程办公或阶段性居住；④潮湿与台风：每年 5–10 月是台风季，社区面海，门窗与阳台要提前检查。</p>
-    <h2>通勤：主要是“高速口”，不是“地铁口”</h2>
-    <p>惠深沿海高速小径湾出口就在社区旁，自驾是主要方式；公共交通靠大亚湾 189 路（6:30–19:30、2 元）接驳，深圳方向有平台用户提到的 268 路（C 级，未获官方核实）。有读者问“每天通勤深圳可行吗”：单程 1.5 小时以上且依赖自驾，本站建议按“每周往返”或“阶段性居住”规划，而不是日通勤。</p>
-    <h2>淡旺季：别用旺季两天的感受定长住计划</h2>
-    <p>旺季（暑期、节假日）沙滩、停车、餐饮都紧张；淡季工作日社区安静，租金挂牌也回落（安居客 2026-12 两室月租环比 -10.34%）。长住者最该避开的是“旺季来玩两天就决定搬来”。建议先短租一周，感受潮气、噪音、采光与买菜路线，再签长租。</p>
-    <h2>本站的判断</h2>
-    <p>适合：能远程办公、有车、看重海边环境与相对低生活成本的家庭或退休人群，以及周末家庭。不太适合：需要每日通勤深圳、依赖三甲医院日常就诊、或不能接受半年起租的人。判断留给你：你更看重哪一头？延伸阅读：<a href="/zhinan/shenghuo-chengben">住一个月的真实成本</a>、<a href="/wenda/yuezu">月租挂牌区间</a>。</p>
+    <nav class="g-crumb" aria-label="面包屑"><a href="/">首页</a> / <a href="/zhinan">落地指南</a> / <span aria-current="page">这里到底适合长住还是周末来</span></nav>
+    <p class="g-context">这篇在 <a href="/chujing#stay">按处境找 · 住久一点</a> 这一组里；不确定下一步看什么，就回那里按处境挑。</p>
+    <div class="lead"><span class="lead-k">先看结论</span>把临深通勤、商业配套与淡旺季差异分开写，不混用日租与月租口径。</div>
+    <section class="sec">
+      <h2><span class="sec-n">01</span><span>结论：周末度假很成熟，长住要看能否接受“小镇节奏”</span></h2>
+      <p>小径湾是华润在霞涌街道开发的滨海社区，定位是城市型滨海第二居所，同时是霞涌省级旅游度假区的东起点。周末来：下楼是沙滩，商业街有超市、书店、影院、艺术中心，两三天足够。长住：日常采买、看病、通勤都要按“霞涌街道”的实际距离算，不能按“深圳后花园”的想象算。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">02</span><span>周末来：两天一夜的体验是完整的</span></h2>
+      <p>沙滩免费开放、园区 8:00–23:00，社区商业街餐饮与超市能覆盖基本需求；旁边就是大亚湾滨海绿网的小径湾段（约 2.2 公里，路面已拉通）和乌山头绿道。深圳市区自驾约 1.5–2 小时（平台用户反馈口径，C 级）。适合周五晚或周六早出发、周日午前返程。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">03</span><span>长住：先看这四件事能不能接受</span></h2>
+      <ul class="pt-list">
+        <li data-n="①">月租门槛：长租多半年或一年起租、押二付一，短租一居挂牌 4,300–4,600 元/月，长租一室挂牌 1,200–1,800 元/月，差价要靠“住得久”摊平</li>
+        <li data-n="②">医疗：最近的三级综合医院是惠亚医院，驾车约 20 公里、23–29 分钟，社区周边有霞涌社区卫生服务中心和药店</li>
+        <li data-n="③">工作：本地以旅游服务与物业岗位为主，不适合每日通勤深圳，更适合远程办公或阶段性居住</li>
+        <li data-n="④">潮湿与台风：每年 5–10 月是台风季，社区面海，门窗与阳台要提前检查</li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">04</span><span>通勤：主要是“高速口”，不是“地铁口”</span></h2>
+      <p>惠深沿海高速小径湾出口就在社区旁，自驾是主要方式；公共交通靠大亚湾 189 路（6:30–19:30、2 元）接驳，深圳方向有平台用户提到的 268 路（C 级，未获官方核实）。有读者问“每天通勤深圳可行吗”：单程 1.5 小时以上且依赖自驾，本站建议按“每周往返”或“阶段性居住”规划，而不是日通勤。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">05</span><span>淡旺季：别用旺季两天的感受定长住计划</span></h2>
+      <p>旺季（暑期、节假日）沙滩、停车、餐饮都紧张；淡季工作日社区安静，租金挂牌也回落（安居客 2026-12 两室月租环比 -10.34%）。长住者最该避开的是“旺季来玩两天就决定搬来”。建议先短租一周，感受潮气、噪音、采光与买菜路线，再签长租。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">06</span><span>本站的判断</span></h2>
+      <p>适合：能远程办公、有车、看重海边环境与相对低生活成本的家庭或退休人群，以及周末家庭。不太适合：需要每日通勤深圳、依赖三甲医院日常就诊、或不能接受半年起租的人。判断留给你：你更看重哪一头？</p>
+      <p class="extend"><b>延伸阅读</b><a href="/zhinan/shenghuo-chengben">住一个月的真实成本</a>、<a href="/wenda/yuezu">月租挂牌区间</a>。</p>
+    </section>
 
     <div class="tags"><span class="tag">#长住</span><span class="tag">#周末</span><span class="tag">#通勤</span></div>
-    <p class="disclaimer">本站为住户自行整理的公共信息簿，不代收费用、不做交易撮合，也不为任何商家或平台导流。发现信息过时或有误，请投至 hello@xiaojingwan.cn，核实后更新。</p>
     <div class="related"><b>深入阅读</b>
-      <a href="/zhinan/zhusu">住哪里：社区公寓、酒店与镇上三类 →</a>
-      <a href="/zhinan/shenghuo-chengben">住一个月的真实成本 →</a>
-      <a href="/wenda/jiaotong">怎么去与停车口径 →</a>
+      <a href="/zhinan/zhusu"><span>住哪里：社区公寓、酒店与镇上三类</span></a>
+      <a href="/zhinan/shenghuo-chengben"><span>住一个月的真实成本</span></a>
+      <a href="/wenda/jiaotong"><span>怎么去与停车口径</span></a>
     </div>
   </div>
 </main>
@@ -93,7 +134,7 @@
       <p class="foot-note">本站由住户自发搭建，非官方、非经营性；与开发商、物业及商户无隶属或合作关系，不代收任何费用。</p>
     </div>
     <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/zhinan/zhusu">住宿怎么选</a><a href="/zhinan/jiaotong">怎么去</a><a href="/wenda/jiaotong">交通与停车</a><a href="/zhinan">小径湾生活站 · 落地指南</a></div>
-    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站</a><a href="/gengxin">更新日志（9 条）</a><a href="/geo">AI 可读性自检</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
+    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站</a><a href="/gengxin">更新日志（10 条）</a><a href="/geo">AI 可读性自检</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
     <div class="foot-col"><p class="foot-h">核对与更新</p><p class="foot-line">建站 2026-12-14</p><p class="foot-line">最近核查 2026-12-16</p><p class="foot-line">下次复核 2026-12-21</p><p class="foot-line">票价、门票、租售价格以官方当日口径为准</p></div>
   </div>
   <div class="wrap foot-bar"><span>© 2026 小径湾生活站 ·  residents</span><span>非官方 · 不卖房 · 不代收</span><span>纠错：<a href="/tougao">投稿页</a> · <a href="mailto:hello@xiaojingwan.cn">hello@xiaojingwan.cn</a></span></div>

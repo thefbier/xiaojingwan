@@ -15,27 +15,51 @@
 <link rel="stylesheet" href="../assets/appearance.css?v=8d79c399">
 <script src="../assets/appearance.js?v=8d79c399"></script>
 <style>
-.g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:52px 0 96px}
-.g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin-bottom:12px}
-.g-hero h1{font-size:30px;line-height:1.36;font-weight:600;margin:0 0 12px;max-width:26em}
-.g-hero .meta{font-size:13px;color:#cfe6ee}
-.g-main{background:var(--sand);padding:0 0 64px}
-.g-body{max-width:760px;margin:0 auto;padding:0 24px}
-.g-crumb{font-size:13px;color:var(--muted);padding:16px 0 0}
+.g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:44px 0 94px;position:relative;overflow:hidden}
+.g-hero .wrap{position:relative;z-index:2}
+.g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin:0 0 12px}
+.g-hero h1{font-size:29px;line-height:1.42;font-weight:600;margin:0 0 10px;max-width:26em}
+.g-hero .meta{font-size:13px;color:#cfe6ee;margin:0}
+.g-main{background:var(--sand);padding:0 0 72px}
+.g-body{max-width:720px;margin:0 auto;padding:0 24px}
+.g-crumb{font-size:13px;color:var(--muted);padding:18px 0 0;line-height:1.7}
 .g-crumb a{color:var(--sea-700);border-bottom:1px solid var(--line)}
-.g-context{font-size:13px;color:var(--muted);line-height:1.8;margin:10px 0 0}
+.g-context{font-size:13px;color:var(--muted);line-height:1.8;margin:12px 0 0}
 .g-context a{color:var(--sea-700);border-bottom:1px solid var(--line)}
-.lead{background:var(--paper);border-left:4px solid var(--accent);border-radius:12px;padding:20px 24px;margin:26px 0;box-shadow:var(--shadow);font-size:16px;line-height:1.85}
-.g-body h2{font-size:20px;color:var(--sea-900);margin:30px 0 12px}
-.g-body p{color:var(--ink);font-size:15.5px;line-height:1.9}
-.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:14px 0}
-.qa h3{font-size:16.5px;color:var(--sea-900);margin:0 0 8px;line-height:1.5}
-.qa p{margin:0;font-size:15px}
-.tags{margin:18px 0}
-.disclaimer{font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:14px;margin-top:26px}
-.related{background:var(--sand-deep);border-radius:14px;padding:20px 24px;margin:30px 0 0}
-.related b{color:var(--sea-900);display:block;margin-bottom:8px}
-.related a{display:block;color:var(--sea-700);padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.lead{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:18px 22px;margin:20px 0 6px;box-shadow:var(--shadow);font-size:15.5px;line-height:1.9;color:var(--sea-900)}
+.lead-k{display:block;font-size:11px;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:5px}
+.sec{margin:36px 0 0}
+.sec h2{display:flex;align-items:baseline;gap:10px;font-size:19px;line-height:1.55;font-weight:600;color:var(--sea-900);margin:0 0 12px}
+.sec-n{flex:none;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums}
+.sec p{font-size:15.5px;line-height:1.95;color:var(--ink);margin:0 0 14px}
+.sec p:last-child{margin-bottom:0}
+.pt-list{list-style:none;margin:0;padding:0}
+.pt-list li{position:relative;padding:0 0 0 26px;margin:0 0 12px;font-size:15.5px;line-height:1.9;color:var(--ink)}
+.pt-list li:last-child{margin-bottom:0}
+.pt-list li::before{content:attr(data-n);position:absolute;left:0;top:0;color:var(--accent);font-weight:600;font-size:14.5px;line-height:2.05}
+.sec .extend{margin:14px 0 0;padding:10px 14px;background:var(--sand);border-radius:10px;font-size:13.5px;line-height:1.9;color:var(--muted)}
+.sec .extend b{color:var(--sea-800);font-weight:600;margin-right:8px}
+.sec .extend a{color:var(--sea-700);border-bottom:1px solid var(--line)}
+.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:12px 0}
+.qa h3{font-size:15.5px;color:var(--sea-900);margin:0 0 6px;line-height:1.55}
+.qa p{margin:0;font-size:15px;line-height:1.85}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:28px 0 0}
+.related{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px 6px;margin:28px 0 0}
+.related b{display:block;color:var(--sea-900);font-size:14.5px;margin-bottom:4px}
+.related a{display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--sea-700);padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.6}
+.related a:last-child{border-bottom:0}
+.related a::after{content:"→";flex:none;color:var(--accent)}
+@media(max-width:640px){
+  .g-hero{padding:32px 0 84px}
+  .g-hero h1{font-size:23px;line-height:1.46}
+  .g-body{padding:0 14px}
+  .g-crumb{padding-top:14px}
+  .lead{padding:16px 17px;font-size:15.5px}
+  .sec{margin-top:30px}
+  .sec h2{font-size:17.5px;line-height:1.55}
+  .sec p,.pt-list li{font-size:15.5px;line-height:1.9}
+  .related{padding:14px 16px 4px}
+}
 </style>
 </head>
 <body>
@@ -56,32 +80,45 @@
     <h1>住一个月的真实成本：月租、物业、停车与三餐</h1>
     <p class="meta">更新 2026-12-16 · 住户整理，以官方当日口径为准</p>
   </div>
-<svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false"><g class="mo-bars"><rect class="mo-bar b1" x="203" y="52" width="18" height="40" rx="2" fill="currentColor" opacity=".4"/><rect class="mo-bar b2" x="267" y="38" width="18" height="54" rx="2" fill="currentColor" opacity=".52"/><rect class="mo-bar b3" x="331" y="60" width="18" height="32" rx="2" fill="currentColor" opacity=".34"/><rect class="mo-bar b4" x="395" y="30" width="18" height="62" rx="2" fill="currentColor" opacity=".62"/><rect class="mo-bar b5" x="459" y="46" width="18" height="46" rx="2" fill="currentColor" opacity=".44"/></g><path d="M180 92 H 500" stroke="currentColor" stroke-width="1" opacity=".4"/></svg>
+  <svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false"><g class="mo-bars"><rect class="mo-bar b1" x="203" y="52" width="18" height="40" rx="2" fill="currentColor" opacity=".4"/><rect class="mo-bar b2" x="267" y="38" width="18" height="54" rx="2" fill="currentColor" opacity=".52"/><rect class="mo-bar b3" x="331" y="60" width="18" height="32" rx="2" fill="currentColor" opacity=".34"/><rect class="mo-bar b4" x="395" y="30" width="18" height="62" rx="2" fill="currentColor" opacity=".62"/><rect class="mo-bar b5" x="459" y="46" width="18" height="46" rx="2" fill="currentColor" opacity=".44"/></g><path d="M180 92 H 500" stroke="currentColor" stroke-width="1" opacity=".4"/></svg>
 </section>
 <main class="g-main">
   <div class="g-body">
-    <div class="g-crumb"><a href="/">首页</a> / <a href="/zhinan">落地指南</a> / <span aria-current="page">住一个月的真实成本</span></div>
-      <p class="g-context">这篇在 <a href="/chujing#stay">按处境找 · 住久一点</a> 这一组里；不确定下一步看什么，就回那里按处境挑。</p>
-    <div class="lead">用 2026 年 12 月公开挂牌价拆一室与两室的开销，标清平台与口径；挂牌不等于成交，短租不算月租。</div>
-    <h2>先说口径：月租看挂牌、费用看实收</h2>
-    <p>本站不掌握任何真实成交台账。下面月租全部来自 2026 年 12 月公开挂牌：安居客霞涌租金榜显示华润小径湾一室 1,500 元/月、两室 2,600 元/月、三室 6,000 元/月；58 同城、乐有家、幸福里等平台挂牌样本横跨 1,100–8,500 元/月，户型、面积、是否含物业差别很大。挂牌价可以谈，成交价通常低于挂牌价。</p>
-    <h2>一室（约 51–59㎡）：每月约 1,700–2,300 元</h2>
-    <p>月租挂牌 1,200–1,800 元（安居客 1,600 元/55.65㎡、乐有家 59㎡ 1,500 元、58 同城 53㎡ 1,200 元等，2026-03 至 2026-12 样本）；物业费按 3.3–3.8 元/㎡·月计约 170–225 元；宽带约 50–80 元/月；水、电、燃气按实耗，夏天空调电费明显高。合计约 1,700–2,300 元/月，不含餐饮与交通。</p>
-    <h2>两室（约 87–112㎡）：每月约 2,700–3,800 元</h2>
-    <p>月租挂牌 1,600–3,250 元（安居客 89㎡ 1,600 元一年起租、乐有家 87㎡ 3,200 元、58 同城 87.33㎡ 一线海景 2,800 元等）；物业费约 290–420 元；车位租金 180 元/月（安居客小区解读）或地面 100 元、地下 230 元/月（58 同城口径）。合计约 2,700–3,800 元/月。</p>
-    <h2>短租与日租：别拿来当月租算</h2>
-    <p>58 同城上小径湾短租一居挂牌 4,300–4,600 元/月（含物业宽带），接近长租一室的三倍；按日租更高。短租适合“先住一周再决定要不要长租”。本站建议：先短租感受潮气、噪音、采光与通勤，再签长租，别在旺季用两天的体验做一年的决定。</p>
-    <h2>吃饭与日常</h2>
-    <p>社区商业街有华润万家超市（腾讯地图口径 08:30–22:00）、7-ELEVEN、美宜佳等便利店；霞涌海鲜市场（海韵广场旁）买海鲜、周边餐馆加工；霞涌镇上的市场与小吃更便宜，但要开车或坐 189 路。一个人自己做饭为主，每月餐饮 800–1,500 元可控；顿顿在外就餐，花费翻倍。</p>
-    <h2>容易被忽略的五笔钱</h2>
-    <p>押金（押二付一或押一付二，占用 2–3 个月租金）、中介费（常见为半个月租金）、物业费是否含在租金里（挂牌要逐条看清）、停车费（社区内平台用户口径 60 元/天，长租车位 180–230 元/月）、往返交通（自驾高速费加油费或高铁票）。把所有费用加总后再比较，比只看月租可靠。延伸阅读：<a href="/wenda/yuezu">月租挂牌口径</a>、<a href="/zhinan/peitao">买菜看病停车</a>。</p>
+    <nav class="g-crumb" aria-label="面包屑"><a href="/">首页</a> / <a href="/zhinan">落地指南</a> / <span aria-current="page">住一个月的真实成本</span></nav>
+    <p class="g-context">这篇在 <a href="/chujing#stay">按处境找 · 住久一点</a> 这一组里；不确定下一步看什么，就回那里按处境挑。</p>
+    <div class="lead"><span class="lead-k">先看结论</span>用 2026 年 12 月公开挂牌价拆一室与两室的开销，标清平台与口径；挂牌不等于成交，短租不算月租。</div>
+    <section class="sec">
+      <h2><span class="sec-n">01</span><span>先说口径：月租看挂牌、费用看实收</span></h2>
+      <p>本站不掌握任何真实成交台账。下面月租全部来自 2026 年 12 月公开挂牌：安居客霞涌租金榜显示华润小径湾一室 1,500 元/月、两室 2,600 元/月、三室 6,000 元/月；58 同城、乐有家、幸福里等平台挂牌样本横跨 1,100–8,500 元/月，户型、面积、是否含物业差别很大。挂牌价可以谈，成交价通常低于挂牌价。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">02</span><span>一室（约 51–59㎡）：每月约 1,700–2,300 元</span></h2>
+      <p>月租挂牌 1,200–1,800 元（安居客 1,600 元/55.65㎡、乐有家 59㎡ 1,500 元、58 同城 53㎡ 1,200 元等，2026-03 至 2026-12 样本）；物业费按 3.3–3.8 元/㎡·月计约 170–225 元；宽带约 50–80 元/月；水、电、燃气按实耗，夏天空调电费明显高。合计约 1,700–2,300 元/月，不含餐饮与交通。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">03</span><span>两室（约 87–112㎡）：每月约 2,700–3,800 元</span></h2>
+      <p>月租挂牌 1,600–3,250 元（安居客 89㎡ 1,600 元一年起租、乐有家 87㎡ 3,200 元、58 同城 87.33㎡ 一线海景 2,800 元等）；物业费约 290–420 元；车位租金 180 元/月（安居客小区解读）或地面 100 元、地下 230 元/月（58 同城口径）。合计约 2,700–3,800 元/月。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">04</span><span>短租与日租：别拿来当月租算</span></h2>
+      <p>58 同城上小径湾短租一居挂牌 4,300–4,600 元/月（含物业宽带），接近长租一室的三倍；按日租更高。短租适合“先住一周再决定要不要长租”。本站建议：先短租感受潮气、噪音、采光与通勤，再签长租，别在旺季用两天的体验做一年的决定。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">05</span><span>吃饭与日常</span></h2>
+      <p>社区商业街有华润万家超市（腾讯地图口径 08:30–22:00）、7-ELEVEN、美宜佳等便利店；霞涌海鲜市场（海韵广场旁）买海鲜、周边餐馆加工；霞涌镇上的市场与小吃更便宜，但要开车或坐 189 路。</p>
+      <p>一个人自己做饭为主，每月餐饮 800–1,500 元可控；顿顿在外就餐，花费翻倍。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">06</span><span>容易被忽略的五笔钱</span></h2>
+      <p>押金（押二付一或押一付二，占用 2–3 个月租金）、中介费（常见为半个月租金）、物业费是否含在租金里（挂牌要逐条看清）、停车费（社区内平台用户口径 60 元/天，长租车位 180–230 元/月）、往返交通（自驾高速费加油费或高铁票）。把所有费用加总后再比较，比只看月租可靠。</p>
+      <p class="extend"><b>延伸阅读</b><a href="/wenda/yuezu">月租挂牌口径</a>、<a href="/zhinan/peitao">买菜看病停车</a>。</p>
+    </section>
 
     <div class="tags"><span class="tag">#月租</span><span class="tag">#成本</span><span class="tag">#物业</span></div>
-    <p class="disclaimer">本站为住户自行整理的公共信息簿，不代收费用、不做交易撮合，也不为任何商家或平台导流。发现信息过时或有误，请投至 hello@xiaojingwan.cn，核实后更新。</p>
     <div class="related"><b>深入阅读</b>
-      <a href="/wenda/yuezu">一句话答案：租一个月多少钱 →</a>
-      <a href="/zhinan/maifang">房价与持有成本的口径 →</a>
-      <a href="/zhinan/zhusu">短租还是长租：三类住宿怎么选 →</a>
+      <a href="/wenda/yuezu"><span>一句话答案：租一个月多少钱</span></a>
+      <a href="/zhinan/maifang"><span>房价与持有成本的口径</span></a>
+      <a href="/zhinan/zhusu"><span>短租还是长租：三类住宿怎么选</span></a>
     </div>
   </div>
 </main>
@@ -93,7 +130,7 @@
       <p class="foot-note">本站由住户自发搭建，非官方、非经营性；与开发商、物业及商户无隶属或合作关系，不代收任何费用。</p>
     </div>
     <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/zhinan/zhusu">住宿怎么选</a><a href="/zhinan/jiaotong">怎么去</a><a href="/wenda/jiaotong">交通与停车</a><a href="/zhinan">小径湾生活站 · 落地指南</a></div>
-    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站</a><a href="/gengxin">更新日志（9 条）</a><a href="/geo">AI 可读性自检</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
+    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站</a><a href="/gengxin">更新日志（10 条）</a><a href="/geo">AI 可读性自检</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
     <div class="foot-col"><p class="foot-h">核对与更新</p><p class="foot-line">建站 2026-12-14</p><p class="foot-line">最近核查 2026-12-16</p><p class="foot-line">下次复核 2026-12-21</p><p class="foot-line">票价、门票、租售价格以官方当日口径为准</p></div>
   </div>
   <div class="wrap foot-bar"><span>© 2026 小径湾生活站 ·  residents</span><span>非官方 · 不卖房 · 不代收</span><span>纠错：<a href="/tougao">投稿页</a> · <a href="mailto:hello@xiaojingwan.cn">hello@xiaojingwan.cn</a></span></div>

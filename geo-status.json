@@ -23,7 +23,7 @@
    "name": "实体可理解",
    "status": "ok",
    "text": "每个内容页部署 JSON-LD，并统一 Organization 的 @id 与 sameAs，与权威仓库建立实体关联；类型与页面正文一致。",
-   "ev": "含结构化数据页面 <code>32/33</code>；含 sameAs <code>18</code> 页；实体锚点 <code>https://xiaojingwan.cn/#organization</code>"
+   "ev": "含结构化数据页面 <code>32/33</code>；含 sameAs <code>19</code> 页；实体锚点 <code>https://xiaojingwan.cn/#organization</code>"
   },
   {
    "no": "③",
@@ -58,7 +58,7 @@
    "name": "引用可监测",
    "status": "part",
    "text": "站内自检（本页）+ 更新日志留痕 + 投稿纠错通道已就位；AI 摘要的第三方抽测由每周监测任务执行，报告不在本站展示。",
-   "ev": "本页本地可复跑；更新日志 <code>9</code> 条；下次复核 <code>2026-12-21</code>"
+   "ev": "本页本地可复跑；更新日志 <code>10</code> 条；下次复核 <code>2026-12-21</code>"
   }
  ]
 }

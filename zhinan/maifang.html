@@ -15,27 +15,51 @@
 <link rel="stylesheet" href="../assets/appearance.css?v=8d79c399">
 <script src="../assets/appearance.js?v=8d79c399"></script>
 <style>
-.g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:52px 0 96px}
-.g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin-bottom:12px}
-.g-hero h1{font-size:30px;line-height:1.36;font-weight:600;margin:0 0 12px;max-width:26em}
-.g-hero .meta{font-size:13px;color:#cfe6ee}
-.g-main{background:var(--sand);padding:0 0 64px}
-.g-body{max-width:760px;margin:0 auto;padding:0 24px}
-.g-crumb{font-size:13px;color:var(--muted);padding:16px 0 0}
+.g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:44px 0 94px;position:relative;overflow:hidden}
+.g-hero .wrap{position:relative;z-index:2}
+.g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin:0 0 12px}
+.g-hero h1{font-size:29px;line-height:1.42;font-weight:600;margin:0 0 10px;max-width:26em}
+.g-hero .meta{font-size:13px;color:#cfe6ee;margin:0}
+.g-main{background:var(--sand);padding:0 0 72px}
+.g-body{max-width:720px;margin:0 auto;padding:0 24px}
+.g-crumb{font-size:13px;color:var(--muted);padding:18px 0 0;line-height:1.7}
 .g-crumb a{color:var(--sea-700);border-bottom:1px solid var(--line)}
-.g-context{font-size:13px;color:var(--muted);line-height:1.8;margin:10px 0 0}
+.g-context{font-size:13px;color:var(--muted);line-height:1.8;margin:12px 0 0}
 .g-context a{color:var(--sea-700);border-bottom:1px solid var(--line)}
-.lead{background:var(--paper);border-left:4px solid var(--accent);border-radius:12px;padding:20px 24px;margin:26px 0;box-shadow:var(--shadow);font-size:16px;line-height:1.85}
-.g-body h2{font-size:20px;color:var(--sea-900);margin:30px 0 12px}
-.g-body p{color:var(--ink);font-size:15.5px;line-height:1.9}
-.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:14px 0}
-.qa h3{font-size:16.5px;color:var(--sea-900);margin:0 0 8px;line-height:1.5}
-.qa p{margin:0;font-size:15px}
-.tags{margin:18px 0}
-.disclaimer{font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:14px;margin-top:26px}
-.related{background:var(--sand-deep);border-radius:14px;padding:20px 24px;margin:30px 0 0}
-.related b{color:var(--sea-900);display:block;margin-bottom:8px}
-.related a{display:block;color:var(--sea-700);padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.lead{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:18px 22px;margin:20px 0 6px;box-shadow:var(--shadow);font-size:15.5px;line-height:1.9;color:var(--sea-900)}
+.lead-k{display:block;font-size:11px;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:5px}
+.sec{margin:36px 0 0}
+.sec h2{display:flex;align-items:baseline;gap:10px;font-size:19px;line-height:1.55;font-weight:600;color:var(--sea-900);margin:0 0 12px}
+.sec-n{flex:none;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums}
+.sec p{font-size:15.5px;line-height:1.95;color:var(--ink);margin:0 0 14px}
+.sec p:last-child{margin-bottom:0}
+.pt-list{list-style:none;margin:0;padding:0}
+.pt-list li{position:relative;padding:0 0 0 26px;margin:0 0 12px;font-size:15.5px;line-height:1.9;color:var(--ink)}
+.pt-list li:last-child{margin-bottom:0}
+.pt-list li::before{content:attr(data-n);position:absolute;left:0;top:0;color:var(--accent);font-weight:600;font-size:14.5px;line-height:2.05}
+.sec .extend{margin:14px 0 0;padding:10px 14px;background:var(--sand);border-radius:10px;font-size:13.5px;line-height:1.9;color:var(--muted)}
+.sec .extend b{color:var(--sea-800);font-weight:600;margin-right:8px}
+.sec .extend a{color:var(--sea-700);border-bottom:1px solid var(--line)}
+.qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:12px 0}
+.qa h3{font-size:15.5px;color:var(--sea-900);margin:0 0 6px;line-height:1.55}
+.qa p{margin:0;font-size:15px;line-height:1.85}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:28px 0 0}
+.related{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px 6px;margin:28px 0 0}
+.related b{display:block;color:var(--sea-900);font-size:14.5px;margin-bottom:4px}
+.related a{display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--sea-700);padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.6}
+.related a:last-child{border-bottom:0}
+.related a::after{content:"→";flex:none;color:var(--accent)}
+@media(max-width:640px){
+  .g-hero{padding:32px 0 84px}
+  .g-hero h1{font-size:23px;line-height:1.46}
+  .g-body{padding:0 14px}
+  .g-crumb{padding-top:14px}
+  .lead{padding:16px 17px;font-size:15.5px}
+  .sec{margin-top:30px}
+  .sec h2{font-size:17.5px;line-height:1.55}
+  .sec p,.pt-list li{font-size:15.5px;line-height:1.9}
+  .related{padding:14px 16px 4px}
+}
 </style>
 </head>
 <body>
@@ -56,32 +80,49 @@
     <h1>值不值得买或长住：房价、租金与持有成本的口径</h1>
     <p class="meta">更新 2026-12-16 · 住户整理，以官方当日口径为准</p>
   </div>
-<svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="mo-wave mo-w1" d="M0 82 C56 70 96 94 152 82 C208 70 248 94 304 82 C360 70 400 94 456 82 C512 70 552 94 608 82 C640 76 660 84 680 82 L680 110 L0 110 Z" fill="currentColor" opacity=".14"/><path class="mo-wave mo-w2" d="M0 94 C64 84 104 104 168 94 C232 84 272 104 336 94 C400 84 440 104 504 94 C568 84 608 104 672 94 L680 96 L680 110 L0 110 Z" fill="currentColor" opacity=".18"/><path class="mo-wave mo-w3" d="M0 68 C60 58 100 78 160 68 C220 58 260 78 320 68 C380 58 420 78 480 68 C540 58 580 78 640 68 C660 64 670 66 680 68" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".42"/></svg>
+  <svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="mo-wave mo-w1" d="M0 82 C56 70 96 94 152 82 C208 70 248 94 304 82 C360 70 400 94 456 82 C512 70 552 94 608 82 C640 76 660 84 680 82 L680 110 L0 110 Z" fill="currentColor" opacity=".14"/><path class="mo-wave mo-w2" d="M0 94 C64 84 104 104 168 94 C232 84 272 104 336 94 C400 84 440 104 504 94 C568 84 608 104 672 94 L680 96 L680 110 L0 110 Z" fill="currentColor" opacity=".18"/><path class="mo-wave mo-w3" d="M0 68 C60 58 100 78 160 68 C220 58 260 78 320 68 C380 58 420 78 480 68 C540 58 580 78 640 68 C660 64 670 66 680 68" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".42"/></svg>
 </section>
 <main class="g-main">
   <div class="g-body">
-    <div class="g-crumb"><a href="/">首页</a> / <a href="/zhinan">落地指南</a> / <span aria-current="page">值不值得买或长住</span></div>
-      <p class="g-context">这篇在 <a href="/chujing#buying">按处境找 · 看房与持有</a> 这一组里；不确定下一步看什么，就回那里按处境挑。</p>
-    <div class="lead">同一小区各平台挂牌均价相差约 17–30%，签约样本离散更大；把挂牌、签约与持有成本分开算，不预测涨跌。</div>
-    <h2>先说结论：先分清“挂牌价”“签约价”“成交价”</h2>
-    <p>截至 2026-12-16 检索：58 同城华润小径湾 2026 年 11 月挂牌均价 8,800 元/㎡（同比 -12%）；房天下 2026-11-28 至 12-04 周挂牌 8,601 元/㎡（周环比 -2.00%）；安居客 2026-12 小区均价 10,267 元/㎡（环比 -0.68%）；幸福里近 6 个月综合约 11,147 元/㎡；吉屋六期参考均价 8,000 元/㎡（有效期至 2026-12-17）。最高与最低相差约 30%，这是平台样本与算法差异，不是同一套房的价格。挂牌不等于成交。</p>
-    <h2>签约样本长什么样：差异主要在产品</h2>
-    <p>房天下公开的签约记录里，四期一套 92.09㎡ 两室 2026-03-04 签约 45 万元（约 4,887 元/㎡）；六期一套 176.38㎡ 四室 2026-02-11 签约 275 万元（约 15,592 元/㎡）。两者相差三倍多，说明“小区均价”对具体房源的参考意义有限：楼层朝向、看海面宽、楼龄装修都让单价明显偏离均值。官方网签均价本站未取得，只用平台挂牌与公开签约个案。</p>
-    <h2>租金能抵多少：用公开挂牌粗算量级</h2>
-    <p>安居客霞涌租金榜 2026-12 显示：华润小径湾一室 1,500 元/月、两室 2,600 元/月（环比 -10.34%）、三室 6,000 元/月（环比 -3.23%）；中国房价行情 2026 年二季度平均房租 26.09 元/月/㎡。以 55㎡ 一室挂牌 1,500 元/月、单价 9,000 元/㎡ 粗算：总价约 49.5 万元，年租金约 1.8 万元，毛租金回报率约 3.6%，未扣物业、空置、中介与维修。这只是量级演示，不是收益承诺。</p>
-    <h2>持有成本：物业费、车位与海边维护</h2>
-    <p>物业费公开口径 3.3–3.8 元/㎡·月（安居客 3.3；58 同城与房天下 3.8；幸福里按分期 3.30–3.80）；按 55㎡ 计每月约 180–225 元，按 90㎡ 计约 300–340 元。车位租金 180 元/月（安居客小区解读）或地面 100 元、地下 230 元/月（58 同城口径）。海边高湿高盐，五金件、外墙、空调与阳台的维护频率高于内陆城市，这部分没有公开统计，只能按实际维修账单估。</p>
-    <h2>规划怎么看：省级度假区是利好，不是承诺</h2>
-    <p>霞涌滨海旅游度假区于 2026-11-16 获评广东省级旅游度假区，范围东起小径湾、西至泡泡海，约 10.5 公里海岸线、约 5.4 平方公里，规划布局“一带两心十组团”，其中明确“小径湾—第二居所组团”（广东省文旅厅公告、惠州市政府）。规划讲的是公共配套与旅游定位，不构成房价保证；小径湾专项控规本站未检索到，列为缺口。</p>
-    <h2>本站的建议顺序</h2>
-    <p>先租后买：至少住过一个台风季和一个旺季再决定；把上面几个价格口径分别截图存档，谈价时对照；不要用“低总价”“海景”这类单一口径做决定。本站不卖房、不预测涨跌、不导流，只提供能核对的口径。延伸阅读：<a href="/zhinan/changzu">长住还是周末来</a>、<a href="/wenda/fanghu">靠石化区会不会有异味</a>。</p>
+    <nav class="g-crumb" aria-label="面包屑"><a href="/">首页</a> / <a href="/zhinan">落地指南</a> / <span aria-current="page">值不值得买或长住</span></nav>
+    <p class="g-context">这篇在 <a href="/chujing#buying">按处境找 · 看房与持有</a> 这一组里；不确定下一步看什么，就回那里按处境挑。</p>
+    <div class="lead"><span class="lead-k">先看结论</span>同一小区各平台挂牌均价相差约 17–30%，签约样本离散更大；把挂牌、签约与持有成本分开算，不预测涨跌。</div>
+    <section class="sec">
+      <h2><span class="sec-n">01</span><span>先说结论：先分清“挂牌价”“签约价”“成交价”</span></h2>
+      <p>截至 2026-12-16 检索：58 同城华润小径湾 2026 年 11 月挂牌均价 8,800 元/㎡（同比 -12%）；房天下 2026-11-28 至 12-04 周挂牌 8,601 元/㎡（周环比 -2.00%）；安居客 2026-12 小区均价 10,267 元/㎡（环比 -0.68%）；幸福里近 6 个月综合约 11,147 元/㎡；吉屋六期参考均价 8,000 元/㎡（有效期至 2026-12-17）。</p>
+      <p>最高与最低相差约 30%，这是平台样本与算法差异，不是同一套房的价格。挂牌不等于成交。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">02</span><span>签约样本长什么样：差异主要在产品</span></h2>
+      <p>房天下公开的签约记录里，四期一套 92.09㎡ 两室 2026-03-04 签约 45 万元（约 4,887 元/㎡）；六期一套 176.38㎡ 四室 2026-02-11 签约 275 万元（约 15,592 元/㎡）。</p>
+      <p>两者相差三倍多，说明“小区均价”对具体房源的参考意义有限：楼层朝向、看海面宽、楼龄装修都让单价明显偏离均值。官方网签均价本站未取得，只用平台挂牌与公开签约个案。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">03</span><span>租金能抵多少：用公开挂牌粗算量级</span></h2>
+      <p>安居客霞涌租金榜 2026-12 显示：华润小径湾一室 1,500 元/月、两室 2,600 元/月（环比 -10.34%）、三室 6,000 元/月（环比 -3.23%）；中国房价行情 2026 年二季度平均房租 26.09 元/月/㎡。</p>
+      <p>以 55㎡ 一室挂牌 1,500 元/月、单价 9,000 元/㎡ 粗算：总价约 49.5 万元，年租金约 1.8 万元，毛租金回报率约 3.6%，未扣物业、空置、中介与维修。这只是量级演示，不是收益承诺。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">04</span><span>持有成本：物业费、车位与海边维护</span></h2>
+      <p>物业费公开口径 3.3–3.8 元/㎡·月（安居客 3.3；58 同城与房天下 3.8；幸福里按分期 3.30–3.80）；按 55㎡ 计每月约 180–225 元，按 90㎡ 计约 300–340 元。</p>
+      <p>车位租金 180 元/月（安居客小区解读）或地面 100 元、地下 230 元/月（58 同城口径）。海边高湿高盐，五金件、外墙、空调与阳台的维护频率高于内陆城市，这部分没有公开统计，只能按实际维修账单估。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">05</span><span>规划怎么看：省级度假区是利好，不是承诺</span></h2>
+      <p>霞涌滨海旅游度假区于 2026-11-16 获评广东省级旅游度假区，范围东起小径湾、西至泡泡海，约 10.5 公里海岸线、约 5.4 平方公里，规划布局“一带两心十组团”，其中明确“小径湾—第二居所组团”（广东省文旅厅公告、惠州市政府）。</p>
+      <p>规划讲的是公共配套与旅游定位，不构成房价保证；小径湾专项控规本站未检索到，列为缺口。</p>
+    </section>
+    <section class="sec">
+      <h2><span class="sec-n">06</span><span>本站的建议顺序</span></h2>
+      <p>先租后买：至少住过一个台风季和一个旺季再决定；把上面几个价格口径分别截图存档，谈价时对照；不要用“低总价”“海景”这类单一口径做决定。本站只提供能核对的口径，不预测涨跌。</p>
+      <p class="extend"><b>延伸阅读</b><a href="/zhinan/changzu">长住还是周末来</a>、<a href="/wenda/fanghu">靠石化区会不会有异味</a>。</p>
+    </section>
 
     <div class="tags"><span class="tag">#房价</span><span class="tag">#持有成本</span><span class="tag">#口径</span></div>
-    <p class="disclaimer">本站为住户自行整理的公共信息簿，不代收费用、不做交易撮合，也不为任何商家或平台导流。发现信息过时或有误，请投至 hello@xiaojingwan.cn，核实后更新。</p>
     <div class="related"><b>深入阅读</b>
-      <a href="/wenda/yuezu">月租与租金回报的量级演示 →</a>
-      <a href="/wenda/fanghu">靠石化区会不会有异味：数据与投诉并列 →</a>
-      <a href="/zhinan/peitao">持有成本里的物业、车位与日常开销 →</a>
+      <a href="/wenda/yuezu"><span>月租与租金回报的量级演示</span></a>
+      <a href="/wenda/fanghu"><span>靠石化区会不会有异味：数据与投诉并列</span></a>
+      <a href="/zhinan/peitao"><span>持有成本里的物业、车位与日常开销</span></a>
     </div>
   </div>
 </main>
@@ -93,7 +134,7 @@
       <p class="foot-note">本站由住户自发搭建，非官方、非经营性；与开发商、物业及商户无隶属或合作关系，不代收任何费用。</p>
     </div>
     <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/zhinan/zhusu">住宿怎么选</a><a href="/zhinan/jiaotong">怎么去</a><a href="/wenda/jiaotong">交通与停车</a><a href="/zhinan">小径湾生活站 · 落地指南</a></div>
-    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站</a><a href="/gengxin">更新日志（9 条）</a><a href="/geo">AI 可读性自检</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
+    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站</a><a href="/gengxin">更新日志（10 条）</a><a href="/geo">AI 可读性自检</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
     <div class="foot-col"><p class="foot-h">核对与更新</p><p class="foot-line">建站 2026-12-14</p><p class="foot-line">最近核查 2026-12-16</p><p class="foot-line">下次复核 2026-12-21</p><p class="foot-line">票价、门票、租售价格以官方当日口径为准</p></div>
   </div>
   <div class="wrap foot-bar"><span>© 2026 小径湾生活站 ·  residents</span><span>非官方 · 不卖房 · 不代收</span><span>纠错：<a href="/tougao">投稿页</a> · <a href="mailto:hello@xiaojingwan.cn">hello@xiaojingwan.cn</a></span></div>
