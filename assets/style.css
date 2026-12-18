@@ -122,7 +122,9 @@ h1,h2,h3,p{margin-top:0}
 
 /* 页脚（2026-12-11）：四栏导航 + 底条。样式集中在这里，各页不再各写一份。 */
 .site-foot{background:var(--sea-900);color:#c9dfe8;border-top:1px solid rgba(255,255,255,.1);
-  padding:0;font-size:13px;text-align:left}
+  /* 2026-12-18：底部 64px 留白是外观控件（左下 #sac 日间/字号、右下 #sac-top）的安全区，
+     否则滚到最底时固定按钮会压住 .foot-bar 的版权与纠错文字。 */
+  padding:0 0 64px;font-size:13px;text-align:left}
 .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.15fr;gap:24px 30px;padding:26px 24px 18px}
 .foot-brand{grid-column:auto}
 .foot-col{min-width:0}
@@ -140,7 +142,8 @@ h1,h2,h3,p{margin-top:0}
 .foot-bar a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;gap:22px 28px}.foot-brand{grid-column:1/-1}}
 @media(max-width:560px){.foot-grid{grid-template-columns:1fr;gap:22px;padding:26px 24px 18px}
-  .foot-bar{flex-direction:column;align-items:flex-start;gap:6px}}
+  .foot-bar{flex-direction:column;align-items:flex-start;gap:6px}
+  .site-foot{padding-bottom:68px}}
 
 .site-footer{background:var(--sea-900);color:#9fbcc9;border-top:1px solid rgba(255,255,255,.1);padding:22px 0}
 .footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
