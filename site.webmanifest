@@ -1,0 +1,28 @@
+{
+ "name": "小径湾生活站",
+ "short_name": "小径湾",
+ "description": "住哪一片、怎么到、长住一个月的账、沙滩和绿道怎么走；每条写清来源与核查日期。",
+ "lang": "zh-CN",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F6F1E7",
+ "theme_color": "#17534A",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

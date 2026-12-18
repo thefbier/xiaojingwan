@@ -10,6 +10,14 @@
     {
       "date": "2026-12-18",
       "status": "已核查",
+      "label": "站标",
+      "title": "站标换成小径湾专属叶形图章，favicon 全套补齐并上线",
+      "note": "页头站标由三站共用的 26px 圆角色块换成小径湾专属图形：青绿渐变圆角图章 + 米白叶形与叶脉，与共用模板的通用圆角色块一眼可分；图形由 scripts/brand.py 单点生成，内联进页面。站点图标补齐并全部上线：favicon.ico（16/32/48）、favicon.svg、apple-touch-icon.png（180）、icon-192/512.png 与 site.webmanifest，全站 head 统一声明，theme-color #17534A。同时提交 IndexNow 验证文件，向 Bing / Yandex 等推送全部 URL。事实与核查日期仍为 2026-12-16。",
+      "url": "/"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "已核查",
       "label": "修复",
       "title": "修复：页脚底部留出控件安全区，滚到最底不再被「夜间 / 字号 / TOP」压住",
       "note": "全站页脚 .site-foot 底部增加 64px 留白（手机 ≤560px 为 68px），让左下外观控件（夜间 / 字号）与右下 TOP 按钮落在 .foot-bar 下方；页脚四栏、版权与纠错文案不变。事实与核查日期仍为 2026-12-16。",
