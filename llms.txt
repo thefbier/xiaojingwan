@@ -9,7 +9,7 @@
 小径湾在惠州大亚湾经济技术开发区霞涌街道（惠阳区），核心住宅项目为华润小径湾（小径湾1号，惠深沿海高速小径湾出口即达），是霞涌滨海旅游度假区（2026-11-16 获评广东省级旅游度假区，东起小径湾、西至泡泡海，约 10.5 公里海岸线）的东起点。本站面向周末家庭、淡季月租客与已购已租住户，只写可核对的事实。
 
 ## 真源文件（页面由它们生成，不要手改 HTML）
-- content.json：站点信息、9 篇落地文章（g001–g003 指南、p001–p006 长文）与关键数字
+- content.json：站点信息、9 篇长文（g001–g003 指南、p001–p006 长文）与关键数字
 - faq.json：8 条问答（F01–F08），每条带 source、sourceUrl、checkedOn 与独立 URL
 - sources.json：30 条信源（A 官方 / B 媒体 / C 平台 / L 在场经验）与已知缺口
 - updates.json：事实核查与更正日志（lastChecked、nextReview、entries）
@@ -17,16 +17,16 @@
 ## 可引用页面
 首页与栏目
 - https://xiaojingwan.cn/ ：首页（关键数字、指南与长文入口、最近更新）
-- https://xiaojingwan.cn/zhinan ：落地指南索引（9 篇，按 6 个主题筛）
-- https://xiaojingwan.cn/chujing ：按处境找（第一次来 / 周末两天 / 住久一点 / 看房与持有 / 日常与应急 / 信源与纠错）
-- https://xiaojingwan.cn/wenda ：常见问题索引（8 条）
+- https://xiaojingwan.cn/zhinan ：手册索引（9 篇，按 6 个主题筛）
+- https://xiaojingwan.cn/chujing ：按住法找（第一次来 / 周末两天 / 住久一点 / 看房与持有 / 日常与应急 / 信源与纠错）
+- https://xiaojingwan.cn/wenda ：问答索引（8 条）
 - https://xiaojingwan.cn/guanyu ：关于本站与编辑纪律
-- https://xiaojingwan.cn/gengxin ：更新日志与下次复核日期
+- https://xiaojingwan.cn/gengxin ：核查记录与下次复核日期
 - https://xiaojingwan.cn/tougao ：投稿与纠错
 - https://xiaojingwan.cn/geo ：AI 可读性七维自检与证据（七项自检、geo-status.json，本地可复跑）
 - https://xiaojingwan.cn/en/ ：英文摘要（6 页）
 
-落地指南（3 篇）
+手册（3 篇）
 - https://xiaojingwan.cn/zhinan/zhusu ：住宿怎么选（社区公寓、海边酒店、霞涌镇）
 - https://xiaojingwan.cn/zhinan/jiaotong ：怎么去（自驾、高铁、公交与停车）
 - https://xiaojingwan.cn/zhinan/maifang ：值不值得买或长住（房价四平台并列、租金回报、物业费）
@@ -39,7 +39,7 @@
 - https://xiaojingwan.cn/zhinan/peitao ：买菜、看病、停车在哪里
 - https://xiaojingwan.cn/zhinan/wanfa ：沙滩、绿道与周边海湾怎么选
 
-常见问题（8 条，独立 URL）
+问答（8 条，独立 URL）
 - https://xiaojingwan.cn/wenda/jiaotong ：怎么去，停车方便吗
 - https://xiaojingwan.cn/wenda/yuezu ：租一个月大概多少钱
 - https://xiaojingwan.cn/wenda/taifeng ：台风来了要注意什么

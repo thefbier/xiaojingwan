@@ -156,6 +156,22 @@ html[data-theme="dark"]{
 .site-foot{padding-bottom:56px}
 @media(max-width:640px){.site-foot{padding-bottom:72px}}
 /* BOOTSTRAP:READING:END */
+/* 小径湾版面层（2026-12-30 改版）
+   目的：与同套模板的站分开——标题走宋体（「手册」气质）、页脚改成「报头 + 三栏」。
+   只用站点已有令牌（--paper/--ink/--sand/--sea-*/--line/--accent/--hero-bg），深浅色自动跟随；
+   首页专属版面在 index.html 的 <style>（.xj-* 前缀），不进本文件。 */
+:root{--xj-serif:"Songti SC","Noto Serif SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",Georgia,serif}
+h1,h2,.brand-text strong{font-family:var(--xj-serif);letter-spacing:.01em}
+.brand-text strong{font-size:16px}
+/* 报头式页脚：站名一排 + 三栏链接 */
+.foot-grid{grid-template-columns:1fr 1fr 1fr;gap:22px 34px;padding:30px 24px 20px}
+.foot-brand{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;
+  padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.14)}
+.foot-name{font-family:var(--xj-serif);font-size:23px;font-weight:600;letter-spacing:.03em;margin:0}
+.foot-tag{font-size:13px;margin:0}
+.foot-note{flex-basis:100%;font-size:11px;margin:0}
+@media(max-width:700px){.foot-grid{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1/-1}}
+@media(max-width:480px){.foot-grid{grid-template-columns:1fr}}
 
 /* BOOTSTRAP:BRAND:START */
 /* 小径湾专属标识（2026-12-18）：青绿叶形图章，取代三站共用的 26px 圆角色块；
