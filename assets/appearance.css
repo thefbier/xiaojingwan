@@ -158,7 +158,7 @@ html[data-theme="dark"]{
 /* BOOTSTRAP:READING:END */
 /* 小径湾版面层（2026-12-30 改版）
    目的：与同套模板的站分开——标题走宋体（「手册」气质）、页脚改成「报头 + 三栏」。
-   只用站点已有令牌（--paper/--ink/--sand/--sea-*/--line/--accent/--hero-bg），深浅色自动跟随；
+   只用站点已有令牌（--paper、--ink、--sand、--sea-*、--line、--accent、--hero-bg），深浅色自动跟随；
    首页专属版面在 index.html 的 <style>（.xj-* 前缀），不进本文件。 */
 :root{--xj-serif:"Songti SC","Noto Serif SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",Georgia,serif}
 h1,h2,.brand-text strong{font-family:var(--xj-serif);letter-spacing:.01em}
